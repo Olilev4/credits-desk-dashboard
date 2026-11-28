@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-11-28 06:57 UTC",
+  "generated_at": "2026-11-28 19:43 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
     "total_applications": 926,
