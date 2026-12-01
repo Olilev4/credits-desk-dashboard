@@ -1,8 +1,8 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-11-30 07:04 UTC",
+  "generated_at": "2026-12-01 01:27 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 926,
+    "total_applications": 928,
     "total_received_usd": 2150090.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
@@ -14,7 +14,7 @@ window.DASHBOARD_DATA = {
       "Rejected": 193,
       "Blocked": 1,
       "Rejected by NVIDIA": 19,
-      "Approved": 4,
+      "Approved": 6,
       "": 1
     }
   },
@@ -49,8 +49,8 @@ window.DASHBOARD_DATA = {
       "Contact email": "evgen@llmapi.ai",
       "Stage": "",
       "Account owner": "",
-      "Applications": "1",
-      "Open": "0",
+      "Applications": "2",
+      "Open": "1",
       "Approved $": "$1,000",
       "Received $": "$1,000",
       "Notes": ""
@@ -10778,7 +10778,7 @@ window.DASHBOARD_DATA = {
       "program": "Crusoe Intelligence Foundry Credit Program",
       "provider": "Crusoe",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Approved",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-09",
@@ -10804,7 +10804,7 @@ window.DASHBOARD_DATA = {
       "program": "Crusoe Intelligence Foundry Credit Program",
       "provider": "Crusoe",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Approved",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-09",
@@ -13813,6 +13813,32 @@ window.DASHBOARD_DATA = {
       "date_applied": "2026-11-27",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "computebase.co",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-11-30",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "llmapi",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-11-30",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -14044,6 +14070,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-11-27",
         3
+      ],
+      [
+        "2026-11-30",
+        2
       ]
     ],
     "received": [
