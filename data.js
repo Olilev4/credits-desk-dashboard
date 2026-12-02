@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-01 01:27 UTC",
+  "generated_at": "2026-12-02 01:40 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 928,
+    "total_applications": 941,
     "total_received_usd": 2150090.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Applied": 524,
-      "Received": 174,
+      "Applied": 532,
+      "Received": 176,
       "Blocked / unable to apply": 3,
       "Action required": 5,
       "Pending": 2,
@@ -15,6 +15,7 @@ window.DASHBOARD_DATA = {
       "Blocked": 1,
       "Rejected by NVIDIA": 19,
       "Approved": 6,
+      "Scheduled": 3,
       "": 1
     }
   },
@@ -38,7 +39,7 @@ window.DASHBOARD_DATA = {
       "Stage": "",
       "Account owner": "",
       "Applications": "2",
-      "Open": "1",
+      "Open": "0",
       "Approved $": "$1,000",
       "Received $": "$1,000",
       "Notes": ""
@@ -50,7 +51,7 @@ window.DASHBOARD_DATA = {
       "Stage": "",
       "Account owner": "",
       "Applications": "2",
-      "Open": "1",
+      "Open": "0",
       "Approved $": "$1,000",
       "Received $": "$1,000",
       "Notes": ""
@@ -73,8 +74,8 @@ window.DASHBOARD_DATA = {
       "Contact email": "yuliia.pankiv@joinvinci.ai",
       "Stage": "",
       "Account owner": "",
-      "Applications": "12",
-      "Open": "6",
+      "Applications": "13",
+      "Open": "7",
       "Approved $": "$18,180",
       "Received $": "$18,000",
       "Notes": ""
@@ -820,7 +821,7 @@ window.DASHBOARD_DATA = {
       "provider": "",
       "credit_amount": "",
       "tier": "",
-      "notes": "Luisa"
+      "notes": "Requires accelerator"
     },
     {
       "program": "Sail for Startups",
@@ -8590,6 +8591,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "adjournal.team",
+      "program": "AssemblyAI Startup Program",
+      "provider": "AssemblyAI",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "tuski",
       "program": "AssemblyAI Startup Program",
       "provider": "AssemblyAI",
@@ -11658,6 +11672,84 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "sessenta.now",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lanthorn.dev",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lineset.cc",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "countersign.llc",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "gladhand.dev",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "outwait.tech",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "joinvinci",
       "program": "Smallest.ai Grants",
       "provider": "Smallest.ai",
@@ -13794,11 +13886,11 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-27",
-      "date_received": null,
+      "date_received": "2026-11-29",
       "next_action": ""
     },
     {
@@ -13833,10 +13925,88 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-30",
+      "date_received": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "joinvinci",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dailies.social",
+      "program": "Geodd Startup Credits",
+      "provider": "",
+      "consultant": "Luisa",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": "104833021"
+    },
+    {
+      "id": "",
+      "company": "pirca.co",
+      "program": "Geodd Startup Credits",
+      "provider": "",
+      "consultant": "Luisa",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "checkrail.cash",
+      "program": "Geodd Startup Credits",
+      "provider": "",
+      "consultant": "Luisa",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "cotejo.club",
+      "program": "Geodd Startup Credits",
+      "provider": "",
+      "consultant": "Luisa",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tringel.pro",
+      "program": "Geodd Startup Credits",
+      "provider": "",
+      "consultant": "Luisa",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-01",
       "date_received": null,
       "next_action": ""
     }
@@ -14074,6 +14244,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-11-30",
         2
+      ],
+      [
+        "2026-12-01",
+        10
       ]
     ],
     "received": [
@@ -14216,6 +14390,14 @@ window.DASHBOARD_DATA = {
       [
         "2026-11-24",
         230000.0
+      ],
+      [
+        "2026-11-29",
+        0
+      ],
+      [
+        "2026-11-30",
+        0
       ]
     ]
   }
