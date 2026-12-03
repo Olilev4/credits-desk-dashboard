@@ -1,21 +1,21 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-02 01:40 UTC",
+  "generated_at": "2026-12-03 06:37 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 941,
-    "total_received_usd": 2150090.0,
+    "total_applications": 963,
+    "total_received_usd": 2601290.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Applied": 532,
-      "Received": 176,
+      "Applied": 540,
+      "Received": 184,
       "Blocked / unable to apply": 3,
       "Action required": 5,
       "Pending": 2,
-      "Rejected": 193,
+      "Rejected": 198,
       "Blocked": 1,
       "Rejected by NVIDIA": 19,
       "Approved": 6,
-      "Scheduled": 3,
+      "Scheduled": 4,
       "": 1
     }
   },
@@ -40,8 +40,8 @@ window.DASHBOARD_DATA = {
       "Account owner": "",
       "Applications": "2",
       "Open": "0",
-      "Approved $": "$1,000",
-      "Received $": "$1,000",
+      "Approved $": "$31,000",
+      "Received $": "$31,000",
       "Notes": ""
     },
     {
@@ -52,8 +52,8 @@ window.DASHBOARD_DATA = {
       "Account owner": "",
       "Applications": "2",
       "Open": "0",
-      "Approved $": "$1,000",
-      "Received $": "$1,000",
+      "Approved $": "$31,000",
+      "Received $": "$31,000",
       "Notes": ""
     },
     {
@@ -110,8 +110,8 @@ window.DASHBOARD_DATA = {
       "Contact email": "valeria.popova@getnevo.ai",
       "Stage": "",
       "Account owner": "",
-      "Applications": "2",
-      "Open": "1",
+      "Applications": "4",
+      "Open": "3",
       "Approved $": "$1,000",
       "Received $": "$1,000",
       "Notes": ""
@@ -714,9 +714,9 @@ window.DASHBOARD_DATA = {
     {
       "program": "BytePlus vStart (ByteDance)",
       "provider": "BytePlus (ByteDance) ModelArk",
-      "credit_amount": "$2,000 no-threshold + up to $100,000",
+      "credit_amount": "",
       "tier": "",
-      "notes": "Denys"
+      "notes": "Among the requirements: at a minimum the company needs to have completed a Series D funding round"
     },
     {
       "program": "Kepler Plan (Tencent/MiniMax/Monad)",
@@ -1774,6 +1774,62 @@ window.DASHBOARD_DATA = {
       "credit_amount": "",
       "tier": "",
       "notes": "Yes"
+    },
+    {
+      "program": "Segmind Startup Ignition",
+      "provider": "Segmind",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "Free.ai Startup Grant",
+      "provider": "Free.ai",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "Mux for Startups",
+      "provider": "Mux",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "Photoroom API Startup plan",
+      "provider": "Photoroom",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "AKOOL Build & Earn",
+      "provider": "AKOOL",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "Eachlabs × İşbank Maximiles",
+      "provider": "each::labs",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "Kling AI NextGen Initiative",
+      "provider": "Kling (Kuaishou)",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "Higgsfield Grants",
+      "provider": "Higgsfield",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
     }
   ],
   "applications": [
@@ -5566,11 +5622,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-10-22",
-      "date_received": null,
+      "date_received": "2026-11-19",
       "next_action": ""
     },
     {
@@ -5579,11 +5635,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-10-23",
-      "date_received": null,
+      "date_received": "2026-11-19",
       "next_action": ""
     },
     {
@@ -5940,7 +5996,7 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "muntin.online",
-      "program": "Azure Founders Hub Basic",
+      "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
       "status": "Received",
@@ -5953,20 +6009,20 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "understudy.fit",
-      "program": "Azure Founders Hub Basic",
+      "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 100000.0,
       "date_applied": "2026-09-28",
-      "date_received": null,
+      "date_received": "2026-12-02",
       "next_action": "Wait for decision"
     },
     {
       "id": "",
       "company": "expandbase",
-      "program": "Azure Founders Hub Basic",
+      "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
       "status": "Applied",
@@ -7429,7 +7485,7 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": 180.0,
       "date_applied": "2026-10-08",
-      "date_received": null,
+      "date_received": "2026-10-28",
       "next_action": ""
     },
     {
@@ -10984,7 +11040,7 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "recension.bond",
-      "program": "Azure for Startups (Investor Network)",
+      "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
       "status": "Applied",
@@ -10997,14 +11053,14 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "Celest.day",
-      "program": "Azure for Startups (Investor Network)",
+      "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
       "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-09",
-      "date_received": null,
+      "date_received": "2026-11-18",
       "next_action": ""
     },
     {
@@ -11715,16 +11771,42 @@ window.DASHBOARD_DATA = {
       "program": "Gradium for Startups",
       "provider": "Gradium",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-02",
       "date_received": null,
       "next_action": ""
     },
     {
       "id": "",
       "company": "gladhand.dev",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-02",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "outwait.tech",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-02",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Kehre.co",
       "program": "Gradium for Startups",
       "provider": "Gradium",
       "consultant": "Yuliia",
@@ -11737,7 +11819,33 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
-      "company": "outwait.tech",
+      "company": "bayfill.co",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tolv.in",
+      "program": "Gradium for Startups",
+      "provider": "Gradium",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dissel.xyz",
       "program": "Gradium for Startups",
       "provider": "Gradium",
       "consultant": "Yuliia",
@@ -12473,7 +12581,7 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": 5600.0,
       "date_applied": "2026-11-12",
-      "date_received": null,
+      "date_received": "2026-11-26",
       "next_action": ""
     },
     {
@@ -12486,7 +12594,7 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": 5600.0,
       "date_applied": "2026-11-12",
-      "date_received": null,
+      "date_received": "2026-11-26",
       "next_action": ""
     },
     {
@@ -12499,7 +12607,7 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": 5600.0,
       "date_applied": "2026-11-13",
-      "date_received": null,
+      "date_received": "2026-11-26",
       "next_action": ""
     },
     {
@@ -12512,7 +12620,7 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": 5600.0,
       "date_applied": "2026-11-13",
-      "date_received": null,
+      "date_received": "2026-11-26",
       "next_action": ""
     },
     {
@@ -12534,11 +12642,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-11-17",
-      "date_received": null,
+      "date_received": "2026-12-02",
       "next_action": ""
     },
     {
@@ -12547,11 +12655,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-11-17",
-      "date_received": null,
+      "date_received": "2026-12-02",
       "next_action": ""
     },
     {
@@ -13286,7 +13394,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "nameboard.watch",
       "program": "AWS Activate Portfolio",
-      "provider": "",
+      "provider": "AWS",
       "consultant": "Denys",
       "status": "Applied",
       "requested_usd": null,
@@ -13613,11 +13721,11 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 30000.0,
       "date_applied": "2026-11-23",
-      "date_received": null,
+      "date_received": "2026-11-27",
       "next_action": ""
     },
     {
@@ -13888,7 +13996,7 @@ window.DASHBOARD_DATA = {
       "consultant": "Dariia",
       "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 30000.0,
       "date_applied": "2026-11-27",
       "date_received": "2026-11-29",
       "next_action": ""
@@ -13927,7 +14035,7 @@ window.DASHBOARD_DATA = {
       "consultant": "Dariia",
       "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 30000.0,
       "date_applied": "2026-11-30",
       "date_received": "2026-11-30",
       "next_action": ""
@@ -13956,7 +14064,7 @@ window.DASHBOARD_DATA = {
       "approved_usd": null,
       "date_applied": "2026-12-01",
       "date_received": null,
-      "next_action": "104833021"
+      "next_action": ""
     },
     {
       "id": "",
@@ -14009,6 +14117,240 @@ window.DASHBOARD_DATA = {
       "date_applied": "2026-12-01",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "getnevo",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-02",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pintle.cloud",
+      "program": "Wiro for Startups",
+      "provider": "Wiro for Startups",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-02",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "astragal.team",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-02",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tringel.pro",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-10-11",
+      "date_received": "2026-12-01",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pirca.co",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-10-11",
+      "date_received": "2026-12-01",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "bitting.bid",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-10-12",
+      "date_received": "2026-12-01",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "sitko.host",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-10-12",
+      "date_received": "2026-12-01",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "getnevo",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-09-25",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "muniment.world",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-09-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "recension.bond",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-09-28",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "FindIQ",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-10-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Yolando",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-10-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "rangeholder.pro",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-11-18",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Letztstand.com",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-11-30",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "astragal.team",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-11-30",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "cofferdam.online",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Received",
+      "requested_usd": null,
+      "approved_usd": 100000.0,
+      "date_applied": "2026-10-12",
+      "date_received": "2026-12-01",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "understudy.fit",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Received",
+      "requested_usd": null,
+      "approved_usd": 100000.0,
+      "date_applied": "2026-09-28",
+      "date_received": "2026-12-02",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pintle.cloud",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-10-16",
+      "date_received": "2026-12-01",
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -14047,7 +14389,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-09-23",
-        5
+        6
       ],
       [
         "2026-09-24",
@@ -14055,11 +14397,11 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-09-25",
-        54
+        55
       ],
       [
         "2026-09-28",
-        43
+        45
       ],
       [
         "2026-09-29",
@@ -14098,8 +14440,12 @@ window.DASHBOARD_DATA = {
         21
       ],
       [
+        "2026-10-11",
+        2
+      ],
+      [
         "2026-10-12",
-        15
+        18
       ],
       [
         "2026-10-13",
@@ -14115,7 +14461,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-10-16",
-        14
+        15
       ],
       [
         "2026-10-19",
@@ -14155,7 +14501,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-10-29",
-        8
+        10
       ],
       [
         "2026-10-30",
@@ -14211,7 +14557,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-11-18",
-        34
+        35
       ],
       [
         "2026-11-19",
@@ -14243,11 +14589,15 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-11-30",
-        2
+        4
       ],
       [
         "2026-12-01",
         10
+      ],
+      [
+        "2026-12-02",
+        6
       ]
     ],
     "received": [
@@ -14377,7 +14727,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-11-19",
-        22600.0
+        72600.0
       ],
       [
         "2026-11-20",
@@ -14392,12 +14742,28 @@ window.DASHBOARD_DATA = {
         230000.0
       ],
       [
+        "2026-11-26",
+        22400.0
+      ],
+      [
+        "2026-11-27",
+        30000.0
+      ],
+      [
         "2026-11-29",
-        0
+        30000.0
       ],
       [
         "2026-11-30",
-        0
+        30000.0
+      ],
+      [
+        "2026-12-01",
+        100000.0
+      ],
+      [
+        "2026-12-02",
+        211200.0
       ]
     ]
   }
