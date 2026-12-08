@@ -1,15 +1,15 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-08 01:34 UTC",
+  "generated_at": "2026-12-08 17:53 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 975,
-    "total_received_usd": 2601290.0,
+    "total_applications": 989,
+    "total_received_usd": 2826290.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Applied": 550,
+      "Applied": 558,
       "Rejected by NVIDIA": 19,
-      "Received": 186,
-      "Rejected": 200,
+      "Received": 189,
+      "Rejected": 203,
       "Scheduled": 2,
       "Approved": 6,
       "Blocked": 1,
@@ -75,7 +75,7 @@ window.DASHBOARD_DATA = {
       "Stage": "",
       "Account owner": "",
       "Applications": "13",
-      "Open": "7",
+      "Open": "6",
       "Approved $": "$18,180",
       "Received $": "$18,000",
       "Notes": ""
@@ -1801,7 +1801,7 @@ window.DASHBOARD_DATA = {
       "provider": "Photoroom",
       "credit_amount": "",
       "tier": "",
-      "notes": "Relevant"
+      "notes": "LinkedIn"
     },
     {
       "program": "AKOOL Build & Earn",
@@ -1836,14 +1836,14 @@ window.DASHBOARD_DATA = {
       "provider": "GitHub ",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "from devs: не вийде, там немає доступу до того що нам треба за ці кредити"
     },
     {
       "program": "oxyy",
       "provider": "oxyy",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "Relevant"
     }
   ],
   "applications": [
@@ -4293,19 +4293,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
-      "company": "estray.club",
-      "program": "AWS Activate Portfolio",
-      "provider": "AWS",
-      "consultant": "Yuliia",
-      "status": "Scheduled",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": "2026-12-04",
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
       "company": "expandbase",
       "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
@@ -6416,7 +6403,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-01",
@@ -8210,9 +8197,9 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-10-23",
       "date_received": null,
       "next_action": ""
@@ -10355,7 +10342,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-20",
@@ -11798,11 +11785,11 @@ window.DASHBOARD_DATA = {
       "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 100000.0,
       "date_applied": "2026-09-28",
-      "date_received": null,
+      "date_received": "2026-12-08",
       "next_action": ""
     },
     {
@@ -14151,7 +14138,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-02",
@@ -14489,11 +14476,11 @@ window.DASHBOARD_DATA = {
       "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 100000.0,
       "date_applied": "2026-10-29",
-      "date_received": null,
+      "date_received": "2026-12-08",
       "next_action": ""
     },
     {
@@ -14519,6 +14506,201 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-07",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "estray.club",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "bulkhead.pro",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "cupel.locker",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "nachtrang.eu",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "zapis.tech",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "ferrule.fit",
+      "program": "Photoroom API Startup plan",
+      "provider": "Photoroom",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Letztstand.com",
+      "program": "Photoroom API Startup plan",
+      "provider": "Photoroom",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pintle.cloud",
+      "program": "Photoroom API Startup plan",
+      "provider": "Photoroom",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "rangeholder.pro",
+      "program": "Google Cloud Bootstrapped",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "cotejo.club",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "sitko.host",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pirca.co",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "saibro.co",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "bitting.bid",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "quinzena.org",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-08",
       "date_received": null,
       "next_action": ""
     }
@@ -14775,11 +14957,15 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-04",
-        8
+        7
       ],
       [
         "2026-12-07",
         4
+      ],
+      [
+        "2026-12-08",
+        14
       ]
     ],
     "received": [
@@ -14946,6 +15132,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-02",
         211200.0
+      ],
+      [
+        "2026-12-08",
+        200000.0
       ]
     ]
   }
