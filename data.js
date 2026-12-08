@@ -1,16 +1,16 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-07 07:03 UTC",
+  "generated_at": "2026-12-08 01:34 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 969,
+    "total_applications": 975,
     "total_received_usd": 2601290.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Applied": 546,
+      "Applied": 550,
       "Rejected by NVIDIA": 19,
       "Received": 186,
-      "Rejected": 197,
-      "Scheduled": 3,
+      "Rejected": 200,
+      "Scheduled": 2,
       "Approved": 6,
       "Blocked": 1,
       "Action required": 5,
@@ -123,7 +123,7 @@ window.DASHBOARD_DATA = {
       "Stage": "",
       "Account owner": "",
       "Applications": "3",
-      "Open": "2",
+      "Open": "1",
       "Approved $": "$1,000",
       "Received $": "$1,000",
       "Notes": ""
@@ -1703,7 +1703,7 @@ window.DASHBOARD_DATA = {
       "provider": "Menlo Ventures + Anthropic",
       "credit_amount": "",
       "tier": "",
-      "notes": "Vadym"
+      "notes": "Relevant"
     },
     {
       "program": "Ramp Startup Perks",
@@ -1717,7 +1717,7 @@ window.DASHBOARD_DATA = {
       "provider": "FounderPass",
       "credit_amount": "",
       "tier": "",
-      "notes": "No"
+      "notes": "Irrelevant"
     },
     {
       "program": "Huawei Cloud Startup Program",
@@ -1731,42 +1731,42 @@ window.DASHBOARD_DATA = {
       "provider": "Amazon",
       "credit_amount": "",
       "tier": "",
-      "notes": "Olia"
+      "notes": "Irrelevant"
     },
     {
       "program": "Deepgram for Startups",
       "provider": "Deepgram",
       "credit_amount": "",
       "tier": "",
-      "notes": "Mykola"
+      "notes": "Irrelevant"
     },
     {
       "program": "NVIDIA NIM Free API",
       "provider": "NVIDIA",
       "credit_amount": "",
       "tier": "",
-      "notes": "Vadym"
+      "notes": "Relevant"
     },
     {
       "program": "NVIDIA DGX Cloud Credits",
       "provider": "NVIDIA",
       "credit_amount": "",
       "tier": "",
-      "notes": "Vadym"
+      "notes": "Relevant"
     },
     {
       "program": "NVIDIA Inception — Premier tier",
       "provider": "NVIDIA",
       "credit_amount": "",
       "tier": "",
-      "notes": "Vadym"
+      "notes": "Relevant"
     },
     {
       "program": "NVIDIA Inception (Gateway)",
       "provider": "NVIDIA",
       "credit_amount": "",
       "tier": "",
-      "notes": "Vadym"
+      "notes": "Relevant"
     },
     {
       "program": "Qwen Cloud AI Catalyst / VC Partner",
@@ -1780,53 +1780,67 @@ window.DASHBOARD_DATA = {
       "provider": "Segmind",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "Seems program closed"
     },
     {
       "program": "Free.ai Startup Grant",
       "provider": "Free.ai",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "Irrelevant"
     },
     {
       "program": "Mux for Startups",
       "provider": "Mux",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "Irrelevant"
     },
     {
       "program": "Photoroom API Startup plan",
       "provider": "Photoroom",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "Relevant"
     },
     {
       "program": "AKOOL Build & Earn",
       "provider": "AKOOL",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "It looks like they don't just give credits away: you have to pay them, and they add a bonus on top of the deposit. So it only makes sense if we're paying AKOOL anyway and everything else checks out."
     },
     {
       "program": "Eachlabs × İşbank Maximiles",
       "provider": "each::labs",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "It requires a Turkish card and has its own terms. If that's not a problem, we can go for it."
     },
     {
       "program": "Kling AI NextGen Initiative",
       "provider": "Kling (Kuaishou)",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "The credits only work in the web app; they can't be used via the API."
     },
     {
       "program": "Higgsfield Grants",
       "provider": "Higgsfield",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "The credits only work in the web app; they can't be used via the API."
+    },
+    {
+      "program": "GitHub ",
+      "provider": "GitHub ",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "oxyy",
+      "provider": "oxyy",
       "credit_amount": "",
       "tier": "",
       "notes": ""
@@ -3360,7 +3374,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-23",
@@ -3399,7 +3413,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-30",
@@ -3746,6 +3760,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "countersign.llc",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-04",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "courante.estate",
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
@@ -3780,6 +3807,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-10",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Dagnul.co",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-07",
       "date_received": null,
       "next_action": ""
     },
@@ -4296,7 +4336,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-27",
@@ -7152,6 +7192,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "Kehre.co",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-07",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "kernpin.tech",
       "program": "Cloudflare for Startups (Tier 1)",
       "provider": "Cloudflare",
@@ -8070,6 +8123,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-30",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Letztstand.com",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-07",
       "date_received": null,
       "next_action": ""
     },
@@ -9821,7 +9887,7 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-04",
@@ -12183,6 +12249,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "sessenta.now",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-04",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "sitko.host",
       "program": "Cloudflare for Startups (Tier 2)",
       "provider": "Cloudflare",
@@ -14429,6 +14508,19 @@ window.DASHBOARD_DATA = {
       "date_applied": null,
       "date_received": "2026-10-07",
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "wayleave.space",
+      "program": "Google Cloud Bootstrapped",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-07",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -14683,7 +14775,11 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-04",
-        6
+        8
+      ],
+      [
+        "2026-12-07",
+        4
       ]
     ],
     "received": [
