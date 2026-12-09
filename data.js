@@ -1,16 +1,16 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-09 03:27 UTC",
+  "generated_at": "2026-12-09 20:15 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 989,
-    "total_received_usd": 2826290.0,
+    "total_applications": 1011,
+    "total_received_usd": 2851290.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Applied": 558,
+      "Applied": 568,
       "Rejected by NVIDIA": 19,
-      "Received": 189,
+      "Received": 190,
       "Rejected": 203,
-      "Scheduled": 2,
+      "Scheduled": 13,
       "Approved": 6,
       "Blocked": 1,
       "Action required": 5,
@@ -1692,13 +1692,6 @@ window.DASHBOARD_DATA = {
       "notes": "already appled for such program"
     },
     {
-      "program": "Not yet approved by devs",
-      "provider": "",
-      "credit_amount": "",
-      "tier": "",
-      "notes": ""
-    },
-    {
       "program": "Anthropic Anthology Fund (Menlo Ventures)",
       "provider": "Menlo Ventures + Anthropic",
       "credit_amount": "",
@@ -1844,6 +1837,69 @@ window.DASHBOARD_DATA = {
       "credit_amount": "",
       "tier": "",
       "notes": "Relevant"
+    },
+    {
+      "program": "Deutsche Telekom TechBoost",
+      "provider": "Deutsche Telekom (T Cloud Public)",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Nowhere does it say the credits cover their LLM Serving. The form requires a trade register number, and they want B2B customers with revenue."
+    },
+    {
+      "program": "FPT Startup Innovation Program",
+      "provider": "FPT Smart Cloud",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Vonage for Startups",
+      "provider": "Vonage (Ericsson)",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Agora VC Conversational AI Jumpstart",
+      "provider": "Agora",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Civo Startup Program",
+      "provider": "Civo",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Polarise — Build on Polarise",
+      "provider": "Polarise",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Aethir Catalyst",
+      "provider": "Aethir",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Isaacus Startup Program",
+      "provider": "Isaacus",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
+    },
+    {
+      "program": "Corti for Startups",
+      "provider": "Corti",
+      "credit_amount": "",
+      "tier": "",
+      "notes": ""
     }
   ],
   "applications": [
@@ -1974,6 +2030,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-13",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "adjournal.team",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
       "date_received": null,
       "next_action": ""
     },
@@ -3803,11 +3872,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-11-10",
-      "date_received": null,
+      "date_received": "2026-12-09",
       "next_action": ""
     },
     {
@@ -8201,7 +8270,7 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": 25000.0,
       "date_applied": "2026-10-23",
-      "date_received": null,
+      "date_received": "2026-12-08",
       "next_action": ""
     },
     {
@@ -10976,6 +11045,19 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "prenos.co",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "prenos.co",
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
@@ -13017,6 +13099,19 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "tapeback.codes",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tapeback.codes",
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
@@ -14394,6 +14489,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "Vidimus.fund",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "watchglass.health",
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
@@ -14570,6 +14678,71 @@ window.DASHBOARD_DATA = {
       "status": "Scheduled",
       "requested_usd": null,
       "approved_usd": null,
+      "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "witnessmark.cc",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "punteo.info",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "12/9/2026",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "soleira.pw",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lhuta.cc",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "prüfpfad.tech",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
       "date_applied": null,
       "date_received": null,
       "next_action": ""
@@ -14701,6 +14874,175 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-08",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "downclimb.ink",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tamis.services",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Letztstand.com",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Vidimus.fund",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lienmark.co",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Trysquare.tools",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "intervalo.pro",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "nameboard.watch",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "adjournal.team",
+      "program": "Vestbee",
+      "provider": "Vestbee",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pintle.cloud",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Dagnul.co",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Letztstand.com",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "estray.club",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
       "date_received": null,
       "next_action": ""
     }
@@ -14965,7 +15307,11 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-08",
-        14
+        15
+      ],
+      [
+        "2026-12-09",
+        12
       ]
     ],
     "received": [
@@ -15135,7 +15481,11 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-08",
-        200000.0
+        225000.0
+      ],
+      [
+        "2026-12-09",
+        25000.0
       ]
     ]
   }
