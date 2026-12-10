@@ -1,16 +1,16 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-09 20:15 UTC",
+  "generated_at": "2026-12-10 13:43 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1011,
-    "total_received_usd": 2851290.0,
+    "total_applications": 1016,
+    "total_received_usd": 2943650.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Applied": 568,
+      "Received": 196,
+      "Applied": 569,
       "Rejected by NVIDIA": 19,
-      "Received": 190,
-      "Rejected": 203,
-      "Scheduled": 13,
+      "Rejected": 204,
+      "Scheduled": 10,
       "Approved": 6,
       "Blocked": 1,
       "Action required": 5,
@@ -1892,14 +1892,518 @@ window.DASHBOARD_DATA = {
       "provider": "Isaacus",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "Relevant"
     },
     {
       "program": "Corti for Startups",
       "provider": "Corti",
       "credit_amount": "",
       "tier": "",
-      "notes": ""
+      "notes": "Relevant"
+    },
+    {
+      "program": "Hanzo Startup Program",
+      "provider": "Hanzo AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Halesis for Startups",
+      "provider": "Halesis",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Super Protocol for Startups",
+      "provider": "Super Protocol",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "AgileRL Arena Credits Program",
+      "provider": "AgileRL",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Ultralytics for Startups",
+      "provider": "Ultralytics",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "RoEx Tonn API Access",
+      "provider": "RoEx",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "GPU Flow Startup Programme",
+      "provider": "GPU Flow",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Sakana Startup Program",
+      "provider": "Sakana AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Phala Startup Program",
+      "provider": "Phala",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "Founders 50 (ImaRouter)",
+      "provider": "ImaRouter",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "LlamaGen for Startups",
+      "provider": "LlamaGen",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "pyannoteAI Startup Program",
+      "provider": "pyannoteAI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Irrelevant"
+    },
+    {
+      "program": "CoralBricks Startup Program",
+      "provider": "CoralBricks",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Parasail for Startups",
+      "provider": "Parasail",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Kakao Cloud Rocket Launcher",
+      "provider": "Kakao Enterprise",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "KRW 5M all members; 20M selected; 35M partner VC/AC-backed; Korea-focused; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Inworld Startup AI Credits",
+      "provider": "Inworld AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups building realtime/interactive consumer apps; Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Qubrid AI Startup Accelerator",
+      "provider": "Qubrid AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups (PR only, no program page found); Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Arcee Trinity Builders Program",
+      "provider": "Arcee AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Developers, researchers, startups; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Venice Incentive Fund (Cohort 2)",
+      "provider": "Venice AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Builders on Venice API (private/uncensored apps); Cohort 2 launches with Venice v2; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Reka API credits for selected projects",
+      "provider": "Reka AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Selected projects; Multimodal incl. video understanding; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Chutes Startup Accelerator",
+      "provider": "Chutes (Rayon Labs)",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Bootstrapped founders eligible; tiered; Decentralized serverless inference for open models; Priority A, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Hub71+ AI",
+      "provider": "Hub71 (Abu Dhabi) with Core42/G42, AI71",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Pre-seed–Series A; VC/accelerator-backed; one founder must relocate to Abu Dhabi; Cohort 21 closes Feb 2027; cash part takes equity; Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "CloudFerro Launch Programme",
+      "provider": "CloudFerro",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups validating workloads on EU sovereign cloud; no equity; Includes CPU/GPU (GPU subject to availability); then 'Deep Space' discount for 12 months; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Hostman for Startups",
+      "provider": "Hostman",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Any stage; short form + call; credits within 3 business days; Excludes bare metal and AI services; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "exe.dev Startup Program",
+      "provider": "exe.dev",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "VC-backed, US-based, pre-Series B, <5 years old; VMs with HTTPS/SSH; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Sesterce LUNA Challenge",
+      "provider": "Sesterce",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Challenge-based selection; EU H200 GPU cloud; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Callin.io Startup Grant",
+      "provider": "Callin.io",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Self-funded, incubator/accelerator, or up to Series A; not existing paying customers; AI phone agents; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Contextual AI Startup Perk",
+      "provider": "Contextual AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Pre-seed to seed; RAG / grounded LLM platform; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "01.AI Startup Program",
+      "provider": "01.AI",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Early-stage AI builders; bootstrapped OK; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "SiliconFlow Partner Program",
+      "provider": "SiliconFlow",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups on SiliconFlow; apply via Feishu form; China-focused; 200+ LLM, image and audio models; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "ModelsLab Suite Credits Program",
+      "provider": "ModelsLab",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Qualification form (tally.so/r/mKa657); Image/video/audio gen APIs; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "FAR AI Early Access",
+      "provider": "FAR Labs",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Early-access signup; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "packet.ai Token Factory",
+      "provider": "packet.ai",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Join waitlist before launch; OpenAI-compatible LLM inference; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Inception Labs (Mercury) free tokens",
+      "provider": "Inception Labs",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Any new account; Diffusion LLM; signup credit, not a program; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Lamini On-Demand credit",
+      "provider": "Lamini",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "New and existing users; Tuning + inference; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "HeyGen Founders Program",
+      "provider": "HeyGen",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Unlimited HeyGen credits for 6 months (incl. Seedance inside HeyGen app) + coaching & distribution. App only, not API; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Tavus Startups & Grants",
+      "provider": "Tavus",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Real-time conversational video avatars (CVI API); Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Cloudinary for Startups",
+      "provider": "Cloudinary",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Image/video API incl. AI image-to-video add-on. Amount from aggregators, official page did not load; Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Shotstack Startup Program",
+      "provider": "Shotstack",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Video editing/render API, not generation; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Talking Avatar Startup Program",
+      "provider": "Talking Avatar",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups up to 20 people; account must be on pay-as-you-go; Minutes added monthly by their team; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "StepFun Startup Program",
+      "provider": "StepFun",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Early-stage teams building products on StepFun models; Also early model access, co-marketing, partner intros. Official page blocked extraction; Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Speko Startup Program (Batch 01)",
+      "provider": "Speko",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Idea-stage OK; demo optional; no account needed to apply; Plus showcase and features on X/LinkedIn; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "FastPix for Startups",
+      "provider": "FastPix",
+      "credit_amount": "<4 years old; <$10M raised; ~10,000 min stored / 100K views per month; Priority C, source: Checked (Hermes, 30.11.2026)",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Arcade for Startups",
+      "provider": "Arcade",
+      "credit_amount": "Pre-seed–Series A; <$15M raised; ≤25 people; VC/accelerator (bootstrapped case by case); Card required; renews at $139/month after 6 months; Priority C, source: Checked (Hermes, 30.11.2026)",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Upstage Startup Program",
+      "provider": "Upstage",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Incorporated within last 7 years; Solar use case; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Google for Startups Accelerator: Sovereign AI (Europe)",
+      "provider": "Google",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "European startups building sovereign/regulated AI; 15-week equity-free cohort; Opened Nov 17, 2026 — applications open now; Priority A, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Google for Startups Accelerator (regional cohorts)",
+      "provider": "Google",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Seed–Series A with traction; regional cohorts (Europe & Israel, India, MENAT, LatAm, SEA, Africa…); 10–15 startups per cohort; equity-free; early access to Google AI products; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Gemini Startup Forum",
+      "provider": "Google (DeepMind + Cloud)",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Seed–Series A, AI as core of product; selection (100 of 2,000+); 4th cohort met Nov 2026; watch for next intake; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Google AI Futures Fund",
+      "provider": "Google Labs",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups building with Google DeepMind models; regional calls (Brazil w/ Monashees, Japan w/ KDDI); Investment program, credits come with it; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "AWS Generative AI Accelerator",
+      "provider": "AWS",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Annual cohort, 8 weeks; GenAI startups worldwide; Check whether 2027 cohort is open; Priority A, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "AWS Startup Accelerator — Cohort 4",
+      "provider": "AWS",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "≤Series B; mature product, 'Go Global' focus; Not for idea stage; Priority A, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Microsoft for Startups Pegasus Program",
+      "provider": "Microsoft",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Post-PMF, Series A+; invite/selection; Page didn't render; confirm still active; Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Meta Llama Startup Program",
+      "provider": "Meta",
+      "credit_amount": "US-incorporated; <$10M raised; building on Llama; First cohort closed May 2025; aggregators list it as rolling — confirm; Priority B, source: Snippet (Hermes, 30.11.2026)",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Qwen AI via Secret",
+      "provider": "Alibaba (Qwen) / Secret",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Secret membership; startup review; Different route from Qwen Cloud VC Partner already in tracker; Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Cerebras Early Access for Builders",
+      "provider": "Cerebras",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Selected builders; apply via form; Separate from Cerebras Free Tier / YC deal in tracker; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Apple Private Cloud Compute for small developers",
+      "provider": "Apple",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "App Store Small Business Program, <2M first-time downloads; Only for apps on Apple platforms; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Unistam Startup Program",
+      "provider": "Unistam",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Pre-seed to Series A; rolling, limited spots per quarter; Managed infra setup, 24/7 support; Priority A, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Build.io Startup Program",
+      "provider": "Build.io",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Referral from a Build.io partner VC/accelerator required; PaaS: compute and add-ons; Heroku/AWS migration help; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Rabata Gen-AI Startup Grant",
+      "provider": "Rabata",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Generative AI startups; S3-compatible object storage only; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Infobip Startup Tribe",
+      "provider": "Infobip",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups approved by Infobip; CPaaS: SMS, voice, WhatsApp, conversational AI; Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Cyso Cloud Startup Program",
+      "provider": "Cyso Cloud",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Registered business <5 years old; EU cloud: compute, storage, Kubernetes; 20h onboarding; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Rails Cloud Startup Program",
+      "provider": "Rails Cloud",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Early-stage; no other active cloud credits; VPS, databases, registry; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Labelbees for Startups",
+      "provider": "Labelbees",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Early-stage startups, labs or teams building AI-first (physical AI); Data curation, model inference and evaluation platform; Priority B, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Vatis Tech Startup Grants",
+      "provider": "Vatis Tech",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Early-stage companies building on speech-to-text; Priority B, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Layercode Startup Program",
+      "provider": "Layercode",
+      "credit_amount": "Raised < $5M; voice AI products; Engineering support, reply within 24h; Priority C, source: Checked (Hermes, 30.11.2026)",
+      "tier": "",
+      "notes": "Relevant"
+    },
+    {
+      "program": "Tencent RTC Startups Program",
+      "provider": "Tencent RTC",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Questionnaire review; Real-time audio/video SDK; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Distribute Startup Program",
+      "provider": "Distribute",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Pre-seed/seed, <24 months old, building in/for Europe; Apps, databases and AI models; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Truobox Startup Program",
+      "provider": "Truobox",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups <3 years old; VPS, hosting, storage; Priority C, source: Checked (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Scalingo Startup Program",
+      "provider": "Scalingo",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Startups and incubators; EU PaaS; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "Plivo Startup Credits Program",
+      "provider": "Plivo",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Backed by Plivo partner funds; Plivo account; Voice, SMS, WhatsApp; Koyal TTS; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "NavTalk for Startups",
+      "provider": "NavTalk",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "<5 years old; Real-time digital human / voice API; Priority C, source: Snippet (Hermes, 30.11.2026)"
+    },
+    {
+      "program": "CloudSetu Startup Program",
+      "provider": "CloudSetu",
+      "credit_amount": "",
+      "tier": "",
+      "notes": "Early-stage startups in India; Priority C, source: Snippet (Hermes, 30.11.2026)"
     }
   ],
   "applications": [
@@ -1909,11 +2413,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-11-10",
-      "date_received": null,
+      "date_received": "2026-12-10",
       "next_action": ""
     },
     {
@@ -3842,6 +4346,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "countersign.llc",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "courante.estate",
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
@@ -4223,11 +4740,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-10-02",
-      "date_received": null,
+      "date_received": "2026-12-10",
       "next_action": ""
     },
     {
@@ -12010,11 +12527,11 @@ window.DASHBOARD_DATA = {
       "program": "Fish Audio Startup Program",
       "provider": "Fish Audio Startup Program",
       "consultant": "Luisa",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 180.0,
       "date_applied": "2026-10-21",
-      "date_received": null,
+      "date_received": "2026-12-10",
       "next_action": ""
     },
     {
@@ -12066,6 +12583,32 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-20",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "recorrida.live",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "recorrida.live",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
       "date_received": null,
       "next_action": ""
     },
@@ -12153,11 +12696,11 @@ window.DASHBOARD_DATA = {
       "program": "Fish Audio Startup Program",
       "provider": "Fish Audio Startup Program",
       "consultant": "Luisa",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 180.0,
       "date_applied": "2026-10-19",
-      "date_received": null,
+      "date_received": "2026-12-10",
       "next_action": ""
     },
     {
@@ -12322,11 +12865,11 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 17000.0,
       "date_applied": "2026-12-04",
-      "date_received": null,
+      "date_received": "2026-12-10",
       "next_action": ""
     },
     {
@@ -12686,11 +13229,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-10-23",
-      "date_received": null,
+      "date_received": "2026-12-10",
       "next_action": ""
     },
     {
@@ -14749,6 +15292,32 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "motivada.club",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "apenso.live",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "ferrule.fit",
       "program": "Photoroom API Startup plan",
       "provider": "Photoroom",
@@ -14792,12 +15361,12 @@ window.DASHBOARD_DATA = {
       "program": "Google Cloud Bootstrapped",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-08",
-      "date_received": null,
-      "next_action": ""
+      "date_received": "2026-12-10",
+      "next_action": "website is not working"
     },
     {
       "id": "",
@@ -14935,10 +15504,10 @@ window.DASHBOARD_DATA = {
       "program": "Vestbee",
       "provider": "Vestbee",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-10",
       "date_received": null,
       "next_action": ""
     },
@@ -14948,10 +15517,10 @@ window.DASHBOARD_DATA = {
       "program": "Vestbee",
       "provider": "Vestbee",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-10",
       "date_received": null,
       "next_action": ""
     },
@@ -14961,10 +15530,10 @@ window.DASHBOARD_DATA = {
       "program": "Vestbee",
       "provider": "Vestbee",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-10",
       "date_received": null,
       "next_action": ""
     },
@@ -14974,10 +15543,10 @@ window.DASHBOARD_DATA = {
       "program": "Vestbee",
       "provider": "Vestbee",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-10",
       "date_received": null,
       "next_action": ""
     },
@@ -15312,6 +15881,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-09",
         12
+      ],
+      [
+        "2026-12-10",
+        9
       ]
     ],
     "received": [
@@ -15486,6 +16059,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-09",
         25000.0
+      ],
+      [
+        "2026-12-10",
+        92360.0
       ]
     ]
   }
