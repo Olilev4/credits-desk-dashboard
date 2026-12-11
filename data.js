@@ -1,15 +1,15 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-10 13:43 UTC",
+  "generated_at": "2026-12-11 09:00 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1016,
-    "total_received_usd": 2943650.0,
+    "total_applications": 1021,
+    "total_received_usd": 2877650.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Received": 196,
-      "Applied": 569,
+      "Received": 197,
+      "Applied": 571,
       "Rejected by NVIDIA": 19,
-      "Rejected": 204,
+      "Rejected": 206,
       "Scheduled": 10,
       "Approved": 6,
       "Blocked": 1,
@@ -4337,11 +4337,11 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 17000.0,
       "date_applied": "2026-12-04",
-      "date_received": null,
+      "date_received": "2026-12-11",
       "next_action": ""
     },
     {
@@ -7769,10 +7769,23 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
+      "status": "Received",
+      "requested_usd": null,
+      "approved_usd": 17000.0,
+      "date_applied": "2026-12-07",
+      "date_received": "2026-12-11",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Kehre.co",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
       "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": "2026-12-07",
+      "date_applied": null,
       "date_received": null,
       "next_action": ""
     },
@@ -8344,7 +8357,7 @@ window.DASHBOARD_DATA = {
       "status": "Received",
       "requested_usd": 25000.0,
       "approved_usd": 25000.0,
-      "date_applied": "2026-09-17",
+      "date_applied": "2026-12-10",
       "date_received": "2026-09-19",
       "next_action": "Monitor credit activation/use"
     },
@@ -10681,11 +10694,11 @@ window.DASHBOARD_DATA = {
       "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-10-16",
-      "date_received": null,
+      "date_received": "2026-12-10",
       "next_action": ""
     },
     {
@@ -11812,11 +11825,11 @@ window.DASHBOARD_DATA = {
       "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-18",
-      "date_received": null,
+      "date_received": "2026-12-10",
       "next_action": ""
     },
     {
@@ -12870,6 +12883,19 @@ window.DASHBOARD_DATA = {
       "approved_usd": 17000.0,
       "date_applied": "2026-12-04",
       "date_received": "2026-12-10",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "sessenta.now",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
+      "date_received": null,
       "next_action": ""
     },
     {
@@ -14967,19 +14993,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
-      "company": "understudy.fit",
-      "program": "Microsoft for Startups",
-      "provider": "Microsoft Azure",
-      "consultant": "Mykhailo",
-      "status": "Received",
-      "requested_usd": null,
-      "approved_usd": 100000.0,
-      "date_applied": "2026-09-28",
-      "date_received": "2026-12-02",
-      "next_action": ""
-    },
-    {
-      "id": "",
       "company": "valico.dev",
       "program": "Cloudflare for Startups (Tier 2)",
       "provider": "Cloudflare",
@@ -15556,10 +15569,10 @@ window.DASHBOARD_DATA = {
       "program": "Vestbee",
       "provider": "Vestbee",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-10",
       "date_received": null,
       "next_action": ""
     },
@@ -15598,13 +15611,65 @@ window.DASHBOARD_DATA = {
       "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-09",
       "date_received": null,
       "next_action": ""
     },
     {
       "id": "",
       "company": "estray.club",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "bulkhead.pro",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "cupel.locker",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-10",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "forbear.works",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "corrigenda.club",
       "program": "oxyy",
       "provider": "oxyy",
       "consultant": "Yuliia",
@@ -15636,7 +15701,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-09-17",
-        2
+        1
       ],
       [
         "2026-09-18",
@@ -15664,7 +15729,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-09-28",
-        45
+        44
       ],
       [
         "2026-09-29",
@@ -15880,11 +15945,11 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-09",
-        12
+        13
       ],
       [
         "2026-12-10",
-        9
+        15
       ]
     ],
     "received": [
@@ -16050,7 +16115,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-02",
-        211200.0
+        111200.0
       ],
       [
         "2026-12-08",
@@ -16063,6 +16128,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-10",
         92360.0
+      ],
+      [
+        "2026-12-11",
+        34000.0
       ]
     ]
   }
