@@ -1,21 +1,21 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-11 09:00 UTC",
+  "generated_at": "2026-12-12 05:28 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1021,
+    "total_applications": 1031,
     "total_received_usd": 2877650.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
       "Received": 197,
-      "Applied": 571,
+      "Applied": 584,
       "Rejected by NVIDIA": 19,
-      "Rejected": 206,
-      "Scheduled": 10,
+      "Rejected": 205,
+      "Scheduled": 4,
       "Approved": 6,
       "Blocked": 1,
       "Action required": 5,
       "Pending": 2,
-      "": 1,
+      "": 5,
       "Blocked / unable to apply": 3
     }
   },
@@ -3033,6 +3033,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "astragal.team",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "bayfill.co",
       "program": "Gradium for Startups",
       "provider": "Gradium",
@@ -3627,19 +3640,6 @@ window.DASHBOARD_DATA = {
       "approved_usd": 1000.0,
       "date_applied": "2026-10-22",
       "date_received": "2026-10-22",
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "Celest.day",
-      "program": "Google for Startups Cloud — AI-first tier",
-      "provider": "Google",
-      "consultant": "Mykhailo",
-      "status": "Applied",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": "2026-10-23",
-      "date_received": null,
       "next_action": ""
     },
     {
@@ -4406,6 +4406,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-07",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Dagnul.co",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-11",
       "date_received": null,
       "next_action": ""
     },
@@ -15244,10 +15257,10 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": "2026-12-09",
+      "date_applied": "2026-12-11",
       "date_received": null,
       "next_action": ""
     },
@@ -15257,7 +15270,7 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "12/9/2026",
@@ -15273,7 +15286,7 @@ window.DASHBOARD_DATA = {
       "status": "Scheduled",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": "2026-12-09",
+      "date_applied": "2026-12-11",
       "date_received": null,
       "next_action": ""
     },
@@ -15283,10 +15296,10 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-11",
       "date_received": null,
       "next_action": ""
     },
@@ -15322,10 +15335,10 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": "2026-12-10",
+      "date_applied": "2026-12-11",
       "date_received": null,
       "next_action": ""
     },
@@ -15374,12 +15387,12 @@ window.DASHBOARD_DATA = {
       "program": "Google Cloud Bootstrapped",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Rejected",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-08",
       "date_received": "2026-12-10",
-      "next_action": "website is not working"
+      "next_action": ""
     },
     {
       "id": "",
@@ -15660,10 +15673,10 @@ window.DASHBOARD_DATA = {
       "program": "oxyy",
       "provider": "oxyy",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-11",
       "date_received": null,
       "next_action": ""
     },
@@ -15673,7 +15686,124 @@ window.DASHBOARD_DATA = {
       "program": "oxyy",
       "provider": "oxyy",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "afterscan.fit",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tapeback.codes",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "titleblock.watch",
+      "program": "oxyy",
+      "provider": "oxyy",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "optima.ac",
+      "program": "",
+      "provider": "",
+      "consultant": "",
+      "status": "",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "optima.ac",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "moonhub.ink",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-09",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "plata.ventures",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dzyne.space",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "entropy.first",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": null,
@@ -15809,7 +15939,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-10-23",
-        29
+        28
       ],
       [
         "2026-10-25",
@@ -15945,11 +16075,15 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-09",
-        13
+        12
       ],
       [
         "2026-12-10",
-        15
+        14
+      ],
+      [
+        "2026-12-11",
+        12
       ]
     ],
     "received": [
