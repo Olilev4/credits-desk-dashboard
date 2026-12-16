@@ -1,16 +1,16 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-15 09:45 UTC",
+  "generated_at": "2026-12-16 05:42 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1056,
-    "total_received_usd": 2907650.0,
+    "total_applications": 1073,
+    "total_received_usd": 3132650.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Received": 198,
-      "Applied": 591,
+      "Received": 201,
+      "Applied": 605,
       "Rejected by NVIDIA": 19,
-      "Rejected": 222,
-      "Scheduled": 7,
+      "Rejected": 223,
+      "Scheduled": 6,
       "Approved": 6,
       "Blocked": 1,
       "Action required": 5,
@@ -74,10 +74,10 @@ window.DASHBOARD_DATA = {
       "Contact email": "yuliia.pankiv@joinvinci.ai",
       "Stage": "",
       "Account owner": "",
-      "Applications": "13",
+      "Applications": "14",
       "Open": "6",
-      "Approved $": "$18,180",
-      "Received $": "$18,000",
+      "Approved $": "$118,180",
+      "Received $": "$118,000",
       "Notes": ""
     },
     {
@@ -122,10 +122,10 @@ window.DASHBOARD_DATA = {
       "Contact email": "viktoria.holiak@expandbase.co",
       "Stage": "",
       "Account owner": "",
-      "Applications": "3",
+      "Applications": "4",
       "Open": "1",
-      "Approved $": "$1,000",
-      "Received $": "$1,000",
+      "Approved $": "$101,000",
+      "Received $": "$101,000",
       "Notes": ""
     },
     {
@@ -3969,6 +3969,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "cofferdam.online",
+      "program": "Isaacus",
+      "provider": "Isaacus",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "computebase.co",
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
@@ -5717,9 +5730,9 @@ window.DASHBOARD_DATA = {
       "consultant": "Mykhailo",
       "status": "Applied",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 100000.0,
       "date_applied": "2026-10-29",
-      "date_received": null,
+      "date_received": "2026-12-15",
       "next_action": ""
     },
     {
@@ -6382,6 +6395,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-26",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "forbear.works",
+      "program": "Isaacus",
+      "provider": "Isaacus",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
       "date_received": null,
       "next_action": ""
     },
@@ -10499,11 +10525,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-11-18",
-      "date_received": null,
+      "date_received": "2026-12-15",
       "next_action": ""
     },
     {
@@ -10568,6 +10594,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-27",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "parley.deal",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
       "date_received": null,
       "next_action": ""
     },
@@ -11678,6 +11717,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "plimsoll.live",
+      "program": "Isaacus",
+      "provider": "Isaacus",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "prenos.co",
       "program": "Cloudflare for Startups (Tier 2)",
       "provider": "Cloudflare",
@@ -12024,6 +12076,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-20",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "rangeholder.pro",
+      "program": "Isaacus",
+      "provider": "Isaacus",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
       "date_received": null,
       "next_action": ""
     },
@@ -12423,7 +12488,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-02",
@@ -12609,6 +12674,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "recension.bond",
+      "program": "Isaacus",
+      "provider": "Isaacus",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
       "date_received": null,
       "next_action": ""
     },
@@ -15491,7 +15569,7 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-11",
@@ -16134,6 +16212,149 @@ window.DASHBOARD_DATA = {
       "date_applied": "2026-12-14",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "cupel.locker",
+      "program": "Super Protocol for Startups",
+      "provider": "Super",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Dagnul.co",
+      "program": "Super Protocol for Startups",
+      "provider": "Super",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "slussvakt.com",
+      "program": "Super Protocol for Startups",
+      "provider": "Super",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pirca.co",
+      "program": "Super Protocol for Startups",
+      "provider": "Super",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "cofferdam.online",
+      "program": "Super Protocol for Startups",
+      "provider": "Super",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "checkrail.cash",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pintle.cloud",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "motivada.club",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "titleblock.watch",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "joinvinci",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Received",
+      "requested_usd": null,
+      "approved_usd": 100000.0,
+      "date_applied": "2026-10-29",
+      "date_received": "2026-12-15",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "expandbase",
+      "program": "Microsoft for Startups",
+      "provider": "Microsoft Azure",
+      "consultant": "Mykhailo",
+      "status": "Received",
+      "requested_usd": null,
+      "approved_usd": 100000.0,
+      "date_applied": "2026-10-29",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -16284,7 +16505,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-10-29",
-        10
+        12
       ],
       [
         "2026-10-30",
@@ -16420,7 +16641,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-15",
-        4
+        19
       ]
     ],
     "received": [
@@ -16607,6 +16828,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-14",
         30000.0
+      ],
+      [
+        "2026-12-15",
+        125000.0
       ]
     ]
   }
