@@ -1,15 +1,15 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-16 05:42 UTC",
+  "generated_at": "2026-12-16 16:52 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1073,
-    "total_received_usd": 3132650.0,
+    "total_applications": 1079,
+    "total_received_usd": 3137650.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
-      "Received": 201,
-      "Applied": 605,
+      "Received": 202,
+      "Applied": 606,
       "Rejected by NVIDIA": 19,
-      "Rejected": 223,
+      "Rejected": 227,
       "Scheduled": 6,
       "Approved": 6,
       "Blocked": 1,
@@ -74,8 +74,8 @@ window.DASHBOARD_DATA = {
       "Contact email": "yuliia.pankiv@joinvinci.ai",
       "Stage": "",
       "Account owner": "",
-      "Applications": "14",
-      "Open": "6",
+      "Applications": "15",
+      "Open": "7",
       "Approved $": "$118,180",
       "Received $": "$118,000",
       "Notes": ""
@@ -110,8 +110,8 @@ window.DASHBOARD_DATA = {
       "Contact email": "valeria.popova@getnevo.ai",
       "Stage": "",
       "Account owner": "",
-      "Applications": "4",
-      "Open": "3",
+      "Applications": "5",
+      "Open": "4",
       "Approved $": "$1,000",
       "Received $": "$1,000",
       "Notes": ""
@@ -2540,10 +2540,23 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "adjournal.team",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-16",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "adjournal.team",
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-09",
@@ -2556,11 +2569,11 @@ window.DASHBOARD_DATA = {
       "program": "Isaacus Startup program",
       "provider": "Isaacus",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5000.0,
       "date_applied": "2026-12-14",
-      "date_received": null,
+      "date_received": "2026-12-16",
       "next_action": ""
     },
     {
@@ -4428,7 +4441,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-07",
@@ -4445,6 +4458,32 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Dagnul.co",
+      "program": "Isaacus",
+      "provider": "Isaacus",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-16",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Dagnul.co",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-16",
       "date_received": null,
       "next_action": ""
     },
@@ -4744,6 +4783,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-12",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "downclimb.ink",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-11-16",
       "date_received": null,
       "next_action": ""
     },
@@ -6465,6 +6517,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "getnevo",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-16",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "gladhand.dev",
       "program": "Gradium for Startups",
       "provider": "Gradium",
@@ -7058,6 +7123,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "joinvinci",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-16",
       "date_received": null,
       "next_action": ""
     },
@@ -8835,7 +8913,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-07",
@@ -10941,7 +11019,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-20",
@@ -16553,7 +16631,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-11-16",
-        14
+        15
       ],
       [
         "2026-11-17",
@@ -16642,6 +16720,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-15",
         19
+      ],
+      [
+        "2026-12-16",
+        5
       ]
     ],
     "received": [
@@ -16832,6 +16914,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-15",
         125000.0
+      ],
+      [
+        "2026-12-16",
+        5000.0
       ]
     ]
   }
