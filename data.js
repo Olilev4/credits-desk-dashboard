@@ -1,21 +1,20 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-17 05:08 UTC",
+  "generated_at": "2026-12-17 12:38 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1079,
+    "total_applications": 1091,
     "total_received_usd": 3137650.0,
     "open_pipeline_usd": 80000.0,
     "status_counts": {
       "Received": 202,
-      "Applied": 606,
+      "Applied": 605,
       "Rejected by NVIDIA": 19,
-      "Rejected": 227,
-      "Scheduled": 6,
+      "Rejected": 233,
+      "Scheduled": 15,
       "Approved": 6,
       "Blocked": 1,
       "Action required": 5,
       "Pending": 2,
-      "": 2,
       "Blocked / unable to apply": 3
     }
   },
@@ -75,7 +74,7 @@ window.DASHBOARD_DATA = {
       "Stage": "",
       "Account owner": "",
       "Applications": "15",
-      "Open": "7",
+      "Open": "6",
       "Approved $": "$118,180",
       "Received $": "$118,000",
       "Notes": ""
@@ -2000,60 +1999,11 @@ window.DASHBOARD_DATA = {
       "notes": "Relevant"
     },
     {
-      "program": "Kakao Cloud Rocket Launcher",
-      "provider": "Kakao Enterprise",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "KRW 5M all members; 20M selected; 35M partner VC/AC-backed; Korea-focused; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Inworld Startup AI Credits",
-      "provider": "Inworld AI",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Startups building realtime/interactive consumer apps; Priority B, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Qubrid AI Startup Accelerator",
-      "provider": "Qubrid AI",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Startups (PR only, no program page found); Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Arcee Trinity Builders Program",
-      "provider": "Arcee AI",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Developers, researchers, startups; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Venice Incentive Fund (Cohort 2)",
-      "provider": "Venice AI",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Builders on Venice API (private/uncensored apps); Cohort 2 launches with Venice v2; Priority C, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Reka API credits for selected projects",
-      "provider": "Reka AI",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Selected projects; Multimodal incl. video understanding; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
       "program": "Chutes Startup Accelerator",
       "provider": "Chutes (Rayon Labs)",
       "credit_amount": "",
       "tier": "",
       "notes": "Bootstrapped founders eligible; tiered; Decentralized serverless inference for open models; Priority A, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Hub71+ AI",
-      "provider": "Hub71 (Abu Dhabi) with Core42/G42, AI71",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Pre-seed–Series A; VC/accelerator-backed; one founder must relocate to Abu Dhabi; Cohort 21 closes Feb 2027; cash part takes equity; Priority B, source: Snippet (Hermes, 30.11.2026)"
     },
     {
       "program": "CloudFerro Launch Programme",
@@ -2077,39 +2027,11 @@ window.DASHBOARD_DATA = {
       "notes": "VC-backed, US-based, pre-Series B, <5 years old; VMs with HTTPS/SSH; Priority C, source: Checked (Hermes, 30.11.2026)"
     },
     {
-      "program": "Sesterce LUNA Challenge",
-      "provider": "Sesterce",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Challenge-based selection; EU H200 GPU cloud; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
       "program": "Callin.io Startup Grant",
       "provider": "Callin.io",
       "credit_amount": "",
       "tier": "",
       "notes": "Self-funded, incubator/accelerator, or up to Series A; not existing paying customers; AI phone agents; Priority C, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Contextual AI Startup Perk",
-      "provider": "Contextual AI",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Pre-seed to seed; RAG / grounded LLM platform; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "01.AI Startup Program",
-      "provider": "01.AI",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Early-stage AI builders; bootstrapped OK; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "SiliconFlow Partner Program",
-      "provider": "SiliconFlow",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Startups on SiliconFlow; apply via Feishu form; China-focused; 200+ LLM, image and audio models; Priority C, source: Snippet (Hermes, 30.11.2026)"
     },
     {
       "program": "ModelsLab Suite Credits Program",
@@ -2126,27 +2048,6 @@ window.DASHBOARD_DATA = {
       "notes": "Early-access signup; Priority C, source: Snippet (Hermes, 30.11.2026)"
     },
     {
-      "program": "packet.ai Token Factory",
-      "provider": "packet.ai",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Join waitlist before launch; OpenAI-compatible LLM inference; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Inception Labs (Mercury) free tokens",
-      "provider": "Inception Labs",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Any new account; Diffusion LLM; signup credit, not a program; Priority C, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Lamini On-Demand credit",
-      "provider": "Lamini",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "New and existing users; Tuning + inference; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
       "program": "HeyGen Founders Program",
       "provider": "HeyGen",
       "credit_amount": "",
@@ -2154,39 +2055,11 @@ window.DASHBOARD_DATA = {
       "notes": "Unlimited HeyGen credits for 6 months (incl. Seedance inside HeyGen app) + coaching & distribution. App only, not API; Priority B, source: Checked (Hermes, 30.11.2026)"
     },
     {
-      "program": "Tavus Startups & Grants",
-      "provider": "Tavus",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Real-time conversational video avatars (CVI API); Priority B, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Cloudinary for Startups",
-      "provider": "Cloudinary",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Image/video API incl. AI image-to-video add-on. Amount from aggregators, official page did not load; Priority B, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Shotstack Startup Program",
-      "provider": "Shotstack",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Video editing/render API, not generation; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
       "program": "Talking Avatar Startup Program",
       "provider": "Talking Avatar",
       "credit_amount": "",
       "tier": "",
       "notes": "Startups up to 20 people; account must be on pay-as-you-go; Minutes added monthly by their team; Priority B, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "StepFun Startup Program",
-      "provider": "StepFun",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Early-stage teams building products on StepFun models; Also early model access, co-marketing, partner intros. Official page blocked extraction; Priority B, source: Snippet (Hermes, 30.11.2026)"
     },
     {
       "program": "Speko Startup Program (Batch 01)",
@@ -2200,98 +2073,14 @@ window.DASHBOARD_DATA = {
       "provider": "FastPix",
       "credit_amount": "<4 years old; <$10M raised; ~10,000 min stored / 100K views per month; Priority C, source: Checked (Hermes, 30.11.2026)",
       "tier": "",
-      "notes": "Relevant"
+      "notes": ""
     },
     {
       "program": "Arcade for Startups",
       "provider": "Arcade",
       "credit_amount": "Pre-seed–Series A; <$15M raised; ≤25 people; VC/accelerator (bootstrapped case by case); Card required; renews at $139/month after 6 months; Priority C, source: Checked (Hermes, 30.11.2026)",
       "tier": "",
-      "notes": "Relevant"
-    },
-    {
-      "program": "Upstage Startup Program",
-      "provider": "Upstage",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Incorporated within last 7 years; Solar use case; Priority C, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Google for Startups Accelerator: Sovereign AI (Europe)",
-      "provider": "Google",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "European startups building sovereign/regulated AI; 15-week equity-free cohort; Opened Nov 17, 2026 — applications open now; Priority A, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Google for Startups Accelerator (regional cohorts)",
-      "provider": "Google",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Seed–Series A with traction; regional cohorts (Europe & Israel, India, MENAT, LatAm, SEA, Africa…); 10–15 startups per cohort; equity-free; early access to Google AI products; Priority B, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Gemini Startup Forum",
-      "provider": "Google (DeepMind + Cloud)",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Seed–Series A, AI as core of product; selection (100 of 2,000+); 4th cohort met Nov 2026; watch for next intake; Priority B, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Google AI Futures Fund",
-      "provider": "Google Labs",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Startups building with Google DeepMind models; regional calls (Brazil w/ Monashees, Japan w/ KDDI); Investment program, credits come with it; Priority C, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "AWS Generative AI Accelerator",
-      "provider": "AWS",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Annual cohort, 8 weeks; GenAI startups worldwide; Check whether 2027 cohort is open; Priority A, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "AWS Startup Accelerator — Cohort 4",
-      "provider": "AWS",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "≤Series B; mature product, 'Go Global' focus; Not for idea stage; Priority A, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Microsoft for Startups Pegasus Program",
-      "provider": "Microsoft",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Post-PMF, Series A+; invite/selection; Page didn't render; confirm still active; Priority B, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Meta Llama Startup Program",
-      "provider": "Meta",
-      "credit_amount": "US-incorporated; <$10M raised; building on Llama; First cohort closed May 2025; aggregators list it as rolling — confirm; Priority B, source: Snippet (Hermes, 30.11.2026)",
-      "tier": "",
-      "notes": "Relevant"
-    },
-    {
-      "program": "Qwen AI via Secret",
-      "provider": "Alibaba (Qwen) / Secret",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Secret membership; startup review; Different route from Qwen Cloud VC Partner already in tracker; Priority B, source: Snippet (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Cerebras Early Access for Builders",
-      "provider": "Cerebras",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "Selected builders; apply via form; Separate from Cerebras Free Tier / YC deal in tracker; Priority B, source: Checked (Hermes, 30.11.2026)"
-    },
-    {
-      "program": "Apple Private Cloud Compute for small developers",
-      "provider": "Apple",
-      "credit_amount": "",
-      "tier": "",
-      "notes": "App Store Small Business Program, <2M first-time downloads; Only for apps on Apple platforms; Priority C, source: Checked (Hermes, 30.11.2026)"
+      "notes": ""
     },
     {
       "program": "Unistam Startup Program",
@@ -2354,7 +2143,7 @@ window.DASHBOARD_DATA = {
       "provider": "Layercode",
       "credit_amount": "Raised < $5M; voice AI products; Engineering support, reply within 24h; Priority C, source: Checked (Hermes, 30.11.2026)",
       "tier": "",
-      "notes": "Relevant"
+      "notes": ""
     },
     {
       "program": "Tencent RTC Startups Program",
@@ -2543,7 +2332,7 @@ window.DASHBOARD_DATA = {
       "program": "Runware",
       "provider": "Runware",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-16",
@@ -3841,7 +3630,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "checkrail.cash",
       "program": "Geodd Startup Credits",
-      "provider": "",
+      "provider": "Geodd",
       "consultant": "Luisa",
       "status": "Applied",
       "requested_usd": null,
@@ -4348,7 +4137,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "cotejo.club",
       "program": "Geodd Startup Credits",
-      "provider": "",
+      "provider": "Geodd",
       "consultant": "Luisa",
       "status": "Applied",
       "requested_usd": null,
@@ -4480,7 +4269,7 @@ window.DASHBOARD_DATA = {
       "program": "Runware",
       "provider": "Runware",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-16",
@@ -4673,7 +4462,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "dailies.social",
       "program": "Geodd Startup Credits",
-      "provider": "",
+      "provider": "Geodd",
       "consultant": "Luisa",
       "status": "Applied",
       "requested_usd": null,
@@ -4796,6 +4585,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-16",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "downclimb.ink",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-17",
       "date_received": null,
       "next_action": ""
     },
@@ -5050,7 +4852,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "ferrule.fit",
       "program": "Alibaba Cloud Startup Program",
-      "provider": "",
+      "provider": "Alibaba",
       "consultant": "",
       "status": "Applied",
       "requested_usd": null,
@@ -5791,7 +5593,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "forbear.works",
       "program": "Alibaba Cloud Startup Program",
-      "provider": "",
+      "provider": "Alibaba",
       "consultant": "",
       "status": "Applied",
       "requested_usd": null,
@@ -7132,7 +6934,7 @@ window.DASHBOARD_DATA = {
       "program": "Runware",
       "provider": "Runware",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-16",
@@ -8052,19 +7854,6 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "kernpin.tech",
-      "program": "",
-      "provider": "",
-      "consultant": "",
-      "status": "",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "kernpin.tech",
       "program": "Nebius AI Builder Program\nCompute Grants",
       "provider": "Nebius",
       "consultant": "Denys",
@@ -8118,7 +7907,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "ledgenone.com",
       "program": "Alibaba Cloud Startup Program",
-      "provider": "",
+      "provider": "Alibaba",
       "consultant": "",
       "status": "Applied",
       "requested_usd": null,
@@ -8935,6 +8724,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "Letztstand.com",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-17",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "lienmark.co",
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
@@ -9314,7 +9116,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "muniment.world",
       "program": "Alibaba Cloud Startup Program",
-      "provider": "",
+      "provider": "Alibaba",
       "consultant": "",
       "status": "Applied",
       "requested_usd": null,
@@ -9886,7 +9688,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "muntin.online",
       "program": "Alibaba Cloud Startup Program",
-      "provider": "",
+      "provider": "Alibaba",
       "consultant": "",
       "status": "Applied",
       "requested_usd": null,
@@ -11186,7 +10988,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "pirca.co",
       "program": "Geodd Startup Credits",
-      "provider": "",
+      "provider": "Geodd",
       "consultant": "Luisa",
       "status": "Applied",
       "requested_usd": null,
@@ -11199,7 +11001,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "plimsoll.live",
       "program": "Alibaba Cloud Startup Program",
-      "provider": "",
+      "provider": "Alibaba",
       "consultant": "",
       "status": "Applied",
       "requested_usd": null,
@@ -11860,6 +11662,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "prenos.co",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-17",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "quinzena.org",
       "program": "Cloudflare for Startups (Tier 1)",
       "provider": "Cloudflare",
@@ -12174,7 +11989,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "recension.bond",
       "program": "Alibaba Cloud Startup Program",
-      "provider": "",
+      "provider": "Alibaba",
       "consultant": "",
       "status": "Applied",
       "requested_usd": null,
@@ -14735,7 +14550,7 @@ window.DASHBOARD_DATA = {
       "id": "",
       "company": "tringel.pro",
       "program": "Geodd Startup Credits",
-      "provider": "",
+      "provider": "Geodd",
       "consultant": "Luisa",
       "status": "Applied",
       "requested_usd": null,
@@ -15465,11 +15280,11 @@ window.DASHBOARD_DATA = {
       "program": "Google Cloud Bootstrapped",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-07",
-      "date_received": null,
+      "date_received": "2026-12-17",
       "next_action": ""
     },
     {
@@ -15807,7 +15622,7 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-08",
-      "date_received": "2026-12-10",
+      "date_received": null,
       "next_action": ""
     },
     {
@@ -16151,19 +15966,6 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "optima.ac",
-      "program": "",
-      "provider": "",
-      "consultant": "",
-      "status": "",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "optima.ac",
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
       "consultant": "Olha",
@@ -16193,11 +15995,11 @@ window.DASHBOARD_DATA = {
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Scheduled",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
+      "date_applied": "2026-12-17",
+      "date_received": "2026-12-17",
       "next_action": ""
     },
     {
@@ -16431,6 +16233,149 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": 100000.0,
       "date_applied": "2026-10-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "ferrule.fit",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-17",
+      "date_received": "2026-12-17",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "bearingtree.tax",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lhuta.cc",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "keelson.ink",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "headright.live",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "kernpin.tech",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "mittkurs.live",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "witnessmark.cc",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "nameboard.watch",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "quinzena.org",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "titleblock.watch",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
       "date_received": null,
       "next_action": ""
     }
@@ -16723,6 +16668,10 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-16",
+        5
+      ],
+      [
+        "2026-12-17",
         5
       ]
     ],
