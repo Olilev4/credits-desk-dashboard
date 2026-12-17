@@ -1,16 +1,16 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-17 12:38 UTC",
+  "generated_at": "2026-12-17 21:53 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
     "total_applications": 1091,
     "total_received_usd": 3137650.0,
-    "open_pipeline_usd": 80000.0,
+    "open_pipeline_usd": 82000.0,
     "status_counts": {
       "Received": 202,
-      "Applied": 605,
+      "Applied": 606,
       "Rejected by NVIDIA": 19,
-      "Rejected": 233,
-      "Scheduled": 15,
+      "Rejected": 235,
+      "Scheduled": 12,
       "Approved": 6,
       "Blocked": 1,
       "Action required": 5,
@@ -16252,13 +16252,13 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "bearingtree.tax",
-      "program": "Google for Startups Cloud — AI-first tier",
+      "program": "Google for Startups Cloud — Bootstrapped",
       "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
-      "requested_usd": null,
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": 2000.0,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-24",
       "date_received": null,
       "next_action": ""
     },
@@ -16267,11 +16267,11 @@ window.DASHBOARD_DATA = {
       "company": "lhuta.cc",
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
+      "consultant": "Olha",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-17",
       "date_received": null,
       "next_action": ""
     },
@@ -16280,8 +16280,8 @@ window.DASHBOARD_DATA = {
       "company": "keelson.ink",
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
+      "consultant": "Olha",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": null,
@@ -16672,7 +16672,11 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-17",
-        5
+        6
+      ],
+      [
+        "2026-12-24",
+        1
       ]
     ],
     "received": [
