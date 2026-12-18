@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-18 12:14 UTC",
+  "generated_at": "2026-12-18 21:42 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1093,
+    "total_applications": 1103,
     "total_received_usd": 3190250.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
       "Received": 206,
-      "Applied": 600,
+      "Applied": 610,
       "Rejected by NVIDIA": 18,
       "Rejected": 239,
       "Scheduled": 12,
@@ -37,8 +37,8 @@ window.DASHBOARD_DATA = {
       "Contact email": "bogdan.zahriia@mailerr.co",
       "Stage": "",
       "Account owner": "",
-      "Applications": "2",
-      "Open": "0",
+      "Applications": "3",
+      "Open": "1",
       "Approved $": "$31,000",
       "Received $": "$31,000",
       "Notes": ""
@@ -121,8 +121,8 @@ window.DASHBOARD_DATA = {
       "Contact email": "viktoria.holiak@expandbase.co",
       "Stage": "",
       "Account owner": "",
-      "Applications": "4",
-      "Open": "1",
+      "Applications": "5",
+      "Open": "2",
       "Approved $": "$101,000",
       "Received $": "$101,000",
       "Notes": ""
@@ -2862,6 +2862,32 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "bayfill.co",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "bayfill.co",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-16",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "bayfill.co",
       "program": "Gradium for Startups",
       "provider": "Gradium",
       "consultant": "Yuliia",
@@ -4175,6 +4201,19 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "countersign.llc",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "countersign.llc",
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
@@ -4806,6 +4845,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-27",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "expandbase",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
       "date_received": null,
       "next_action": ""
     },
@@ -8751,6 +8803,19 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "lineset.cc",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lineset.cc",
       "program": "Gradium for Startups",
       "provider": "Gradium",
       "consultant": "Yuliia",
@@ -8863,6 +8928,19 @@ window.DASHBOARD_DATA = {
       "approved_usd": 30000.0,
       "date_applied": "2026-11-27",
       "date_received": "2026-11-29",
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "mailerr",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
+      "date_received": null,
       "next_action": ""
     },
     {
@@ -10383,6 +10461,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-17",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "outwait.tech",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
       "date_received": null,
       "next_action": ""
     },
@@ -16404,6 +16495,45 @@ window.DASHBOARD_DATA = {
       "date_applied": null,
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "ferrule.fit",
+      "program": "Polarise — Build on Polarise",
+      "provider": "Polarise",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "recension.bond",
+      "program": "Polarise — Build on Polarise",
+      "provider": "Polarise",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "keelson.ink",
+      "program": "Polarise — Build on Polarise",
+      "provider": "Polarise",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-18",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -16694,11 +16824,15 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-16",
-        5
+        6
       ],
       [
         "2026-12-17",
         8
+      ],
+      [
+        "2026-12-18",
+        9
       ],
       [
         "2026-12-24",
