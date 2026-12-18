@@ -1,17 +1,17 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-18 04:35 UTC",
+  "generated_at": "2026-12-18 12:14 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1091,
-    "total_received_usd": 3137650.0,
+    "total_applications": 1093,
+    "total_received_usd": 3190250.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
-      "Received": 202,
-      "Applied": 606,
-      "Rejected by NVIDIA": 19,
-      "Rejected": 235,
+      "Received": 206,
+      "Applied": 600,
+      "Rejected by NVIDIA": 18,
+      "Rejected": 239,
       "Scheduled": 12,
-      "Approved": 6,
+      "Approved": 7,
       "Blocked": 1,
       "Action required": 5,
       "Pending": 2,
@@ -110,7 +110,7 @@ window.DASHBOARD_DATA = {
       "Stage": "",
       "Account owner": "",
       "Applications": "5",
-      "Open": "4",
+      "Open": "3",
       "Approved $": "$1,000",
       "Received $": "$1,000",
       "Notes": ""
@@ -6310,7 +6310,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-02",
@@ -8728,7 +8728,7 @@ window.DASHBOARD_DATA = {
       "program": "Runware",
       "provider": "Runware",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-17",
@@ -8758,6 +8758,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lineset.cc",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit Startups",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-17",
       "date_received": null,
       "next_action": ""
     },
@@ -10392,11 +10405,11 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 17000.0,
       "date_applied": "2026-12-14",
-      "date_received": null,
+      "date_received": "2026-12-17",
       "next_action": ""
     },
     {
@@ -10470,11 +10483,11 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 30000.0,
       "date_applied": "2026-11-27",
-      "date_received": null,
+      "date_received": "2026-12-18",
       "next_action": ""
     },
     {
@@ -11666,7 +11679,7 @@ window.DASHBOARD_DATA = {
       "program": "Runware",
       "provider": "Runware",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-17",
@@ -11887,11 +11900,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Rejected by NVIDIA",
+      "status": "Approved",
       "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
+      "approved_usd": 10000.0,
+      "date_applied": "2026-09-29",
+      "date_received": "2026-12-18",
       "next_action": ""
     },
     {
@@ -12706,7 +12719,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-10",
@@ -12719,11 +12732,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-12-10",
-      "date_received": null,
+      "date_received": "2026-12-18",
       "next_action": ""
     },
     {
@@ -14249,6 +14262,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "tolv.in",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-17",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "tringel.pro",
       "program": "Cloudflare for Startups (Tier 2)",
       "provider": "Cloudflare",
@@ -14539,7 +14565,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-20",
@@ -16432,7 +16458,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-09-29",
-        26
+        27
       ],
       [
         "2026-09-30",
@@ -16672,7 +16698,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-17",
-        6
+        8
       ],
       [
         "2026-12-24",
@@ -16871,6 +16897,14 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-16",
         5000.0
+      ],
+      [
+        "2026-12-17",
+        17000.0
+      ],
+      [
+        "2026-12-18",
+        35600.0
       ]
     ]
   }
