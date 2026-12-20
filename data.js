@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-20 17:00 UTC",
+  "generated_at": "2026-12-20 21:15 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
     "total_applications": 1103,
@@ -9,8 +9,8 @@ window.DASHBOARD_DATA = {
       "Received": 206,
       "Applied": 610,
       "Rejected by NVIDIA": 18,
-      "Rejected": 239,
-      "Scheduled": 12,
+      "Rejected": 240,
+      "Scheduled": 11,
       "Approved": 7,
       "Blocked": 1,
       "Action required": 5,
@@ -16099,7 +16099,7 @@ window.DASHBOARD_DATA = {
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-09",
@@ -16125,10 +16125,10 @@ window.DASHBOARD_DATA = {
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-20",
       "date_received": null,
       "next_action": ""
     },
@@ -16833,6 +16833,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-18",
         9
+      ],
+      [
+        "2026-12-20",
+        1
       ],
       [
         "2026-12-24",
