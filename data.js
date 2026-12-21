@@ -1,16 +1,16 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-21 04:43 UTC",
+  "generated_at": "2026-12-21 14:36 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1103,
-    "total_received_usd": 3190250.0,
+    "total_applications": 1111,
+    "total_received_usd": 3287650.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
-      "Received": 206,
-      "Applied": 610,
+      "Received": 213,
+      "Applied": 605,
       "Rejected by NVIDIA": 18,
-      "Rejected": 240,
-      "Scheduled": 11,
+      "Rejected": 243,
+      "Scheduled": 14,
       "Approved": 7,
       "Blocked": 1,
       "Action required": 5,
@@ -1891,7 +1891,7 @@ window.DASHBOARD_DATA = {
       "provider": "Isaacus",
       "credit_amount": "",
       "tier": "",
-      "notes": "Relevant"
+      "notes": "we cannot use this credits"
     },
     {
       "program": "Corti for Startups",
@@ -2375,6 +2375,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "adjournal.team",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
       "date_received": null,
       "next_action": ""
     },
@@ -2882,6 +2895,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-16",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "bayfill.co",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-21",
       "date_received": null,
       "next_action": ""
     },
@@ -4282,11 +4308,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-12-11",
-      "date_received": null,
+      "date_received": "2026-12-21",
       "next_action": ""
     },
     {
@@ -8767,11 +8793,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-12-14",
-      "date_received": null,
+      "date_received": "2026-12-21",
       "next_action": ""
     },
     {
@@ -10366,11 +10392,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-10-28",
-      "date_received": null,
+      "date_received": "2026-12-21",
       "next_action": ""
     },
     {
@@ -11757,11 +11783,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-12-12",
-      "date_received": null,
+      "date_received": "2026-12-21",
       "next_action": ""
     },
     {
@@ -13226,11 +13252,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-11-18",
-      "date_received": null,
+      "date_received": "2026-12-21",
       "next_action": ""
     },
     {
@@ -13893,6 +13919,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-10-02",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tapeback.codes",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
       "date_received": null,
       "next_action": ""
     },
@@ -15280,11 +15319,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-12-14",
-      "date_received": null,
+      "date_received": "2026-12-21",
       "next_action": ""
     },
     {
@@ -15735,11 +15774,11 @@ window.DASHBOARD_DATA = {
       "program": "Google Cloud Bootstrapped",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-12-08",
-      "date_received": null,
+      "date_received": "2026-12-21",
       "next_action": ""
     },
     {
@@ -16138,11 +16177,11 @@ window.DASHBOARD_DATA = {
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Scheduled",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
+      "date_applied": "2026-12-21",
+      "date_received": "2026-12-21",
       "next_action": ""
     },
     {
@@ -16324,6 +16363,71 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tolv.in",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-21",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "recorrida.live",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "forbear.works",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "contracena.online",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "outwait.tech",
+      "program": "Parasail",
+      "provider": "Parasail",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": null,
       "date_received": null,
       "next_action": ""
     },
@@ -16839,6 +16943,10 @@ window.DASHBOARD_DATA = {
         1
       ],
       [
+        "2026-12-21",
+        3
+      ],
+      [
         "2026-12-24",
         1
       ]
@@ -17043,6 +17151,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-18",
         35600.0
+      ],
+      [
+        "2026-12-21",
+        97400.0
       ]
     ]
   }
