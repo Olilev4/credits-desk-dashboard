@@ -1,20 +1,20 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-22 00:12 UTC",
+  "generated_at": "2026-12-22 13:41 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1111,
-    "total_received_usd": 3287650.0,
+    "total_applications": 1123,
+    "total_received_usd": 3488650.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
-      "Received": 213,
-      "Applied": 609,
+      "Received": 219,
+      "Applied": 616,
       "Rejected by NVIDIA": 18,
-      "Rejected": 243,
-      "Scheduled": 10,
+      "Rejected": 248,
+      "Scheduled": 5,
       "Approved": 7,
       "Blocked": 1,
       "Action required": 5,
-      "Pending": 2,
+      "Pending": 1,
       "Blocked / unable to apply": 3
     }
   },
@@ -85,7 +85,7 @@ window.DASHBOARD_DATA = {
       "Contact email": "vlad.tyshchenko@tuski.ai",
       "Stage": "",
       "Account owner": "",
-      "Applications": "9",
+      "Applications": "10",
       "Open": "5",
       "Approved $": "$41,000",
       "Received $": "$41,000",
@@ -110,9 +110,9 @@ window.DASHBOARD_DATA = {
       "Stage": "",
       "Account owner": "",
       "Applications": "5",
-      "Open": "3",
-      "Approved $": "$1,000",
-      "Received $": "$1,000",
+      "Open": "2",
+      "Approved $": "$101,000",
+      "Received $": "$101,000",
       "Notes": ""
     },
     {
@@ -122,7 +122,7 @@ window.DASHBOARD_DATA = {
       "Stage": "",
       "Account owner": "",
       "Applications": "5",
-      "Open": "2",
+      "Open": "1",
       "Approved $": "$101,000",
       "Received $": "$101,000",
       "Notes": ""
@@ -2891,11 +2891,11 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 17000.0,
       "date_applied": "2026-12-16",
-      "date_received": null,
+      "date_received": "2026-12-22",
       "next_action": ""
     },
     {
@@ -2904,7 +2904,7 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-21",
@@ -4230,7 +4230,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-18",
@@ -4243,7 +4243,7 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-10",
@@ -4533,6 +4533,45 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dissel.xyz",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dissel.xyz",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dissel.xyz",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-21",
       "date_received": null,
       "next_action": ""
     },
@@ -4880,7 +4919,7 @@ window.DASHBOARD_DATA = {
       "program": "Runware",
       "provider": "Runware",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-18",
@@ -6362,11 +6401,11 @@ window.DASHBOARD_DATA = {
       "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 100000.0,
       "date_applied": "2026-09-25",
-      "date_received": null,
+      "date_received": "2026-12-22",
       "next_action": ""
     },
     {
@@ -6411,6 +6450,19 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "gladhand.dev",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-21",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "gladhand.dev",
       "program": "Gradium for Startups",
       "provider": "Gradium",
       "consultant": "Yuliia",
@@ -6418,6 +6470,32 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-02",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "gladhand.dev",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "gladhand.dev",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
       "date_received": null,
       "next_action": ""
     },
@@ -8858,11 +8936,11 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit Startups",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 17000.0,
       "date_applied": "2026-12-17",
-      "date_received": null,
+      "date_received": "2026-12-22",
       "next_action": ""
     },
     {
@@ -9495,11 +9573,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate",
       "provider": "AWS",
       "consultant": "",
-      "status": "Pending",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": null,
-      "date_received": null,
+      "date_received": "2026-12-22",
       "next_action": "Follow up with NVIDIA"
     },
     {
@@ -10496,7 +10574,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-18",
@@ -12797,11 +12875,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Denys",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-10-15",
-      "date_received": null,
+      "date_received": "2026-12-22",
       "next_action": ""
     },
     {
@@ -14396,11 +14474,11 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 17000.0,
       "date_applied": "2026-12-17",
-      "date_received": null,
+      "date_received": "2026-12-22",
       "next_action": ""
     },
     {
@@ -14855,6 +14933,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-17",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tuski",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-21",
       "date_received": null,
       "next_action": ""
     },
@@ -15436,7 +15527,7 @@ window.DASHBOARD_DATA = {
       "program": "Google Cloud Bootstrapped",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Rejected",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-07",
@@ -15726,6 +15817,97 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-15",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Kneewall.co",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dativ.vip",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "heedwell.live",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dramatis.club",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "scruple.live",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pontra.org",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "foreshot.global",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
       "date_received": null,
       "next_action": ""
     },
@@ -16454,7 +16636,7 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": 100000.0,
       "date_applied": "2026-10-29",
-      "date_received": null,
+      "date_received": "2026-10-28",
       "next_action": ""
     },
     {
@@ -16511,97 +16693,6 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
-      "company": "headright.live",
-      "program": "Google for Startups Cloud — AI-first tier",
-      "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "kernpin.tech",
-      "program": "Google for Startups Cloud — AI-first tier",
-      "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "mittkurs.live",
-      "program": "Google for Startups Cloud — AI-first tier",
-      "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "witnessmark.cc",
-      "program": "Google for Startups Cloud — AI-first tier",
-      "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "nameboard.watch",
-      "program": "Google for Startups Cloud — AI-first tier",
-      "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "quinzena.org",
-      "program": "Google for Startups Cloud — AI-first tier",
-      "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
-      "company": "titleblock.watch",
-      "program": "Google for Startups Cloud — AI-first tier",
-      "provider": "Google",
-      "consultant": "",
-      "status": "Scheduled",
-      "requested_usd": null,
-      "approved_usd": null,
-      "date_applied": null,
-      "date_received": null,
-      "next_action": ""
-    },
-    {
-      "id": "",
       "company": "ferrule.fit",
       "program": "Polarise — Build on Polarise",
       "provider": "Polarise",
@@ -16636,6 +16727,71 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-18",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "titleblock.watch",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "wiredrag.systems",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "turnout.here",
+      "program": "Aethir",
+      "provider": "Aethir",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lapwing.work",
+      "program": "Aethir",
+      "provider": "Aethir",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "scantling.xyz",
+      "program": "Aethir",
+      "provider": "Aethir",
+      "consultant": "Yuliia",
+      "status": "Scheduled",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-22",
       "date_received": null,
       "next_action": ""
     }
@@ -16944,7 +17100,11 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-21",
-        7
+        10
+      ],
+      [
+        "2026-12-22",
+        16
       ],
       [
         "2026-12-24",
@@ -17026,7 +17186,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-10-28",
-        106000.0
+        206000.0
       ],
       [
         "2026-10-30",
@@ -17155,6 +17315,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-21",
         97400.0
+      ],
+      [
+        "2026-12-22",
+        201000.0
       ]
     ]
   }
