@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-21 14:36 UTC",
+  "generated_at": "2026-12-22 00:12 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
     "total_applications": 1111,
@@ -7,10 +7,10 @@ window.DASHBOARD_DATA = {
     "open_pipeline_usd": 82000.0,
     "status_counts": {
       "Received": 213,
-      "Applied": 605,
+      "Applied": 609,
       "Rejected by NVIDIA": 18,
       "Rejected": 243,
-      "Scheduled": 14,
+      "Scheduled": 10,
       "Approved": 7,
       "Blocked": 1,
       "Action required": 5,
@@ -16385,10 +16385,10 @@ window.DASHBOARD_DATA = {
       "program": "Parasail",
       "provider": "Parasail",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-21",
       "date_received": null,
       "next_action": ""
     },
@@ -16398,10 +16398,10 @@ window.DASHBOARD_DATA = {
       "program": "Parasail",
       "provider": "Parasail",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-21",
       "date_received": null,
       "next_action": ""
     },
@@ -16411,10 +16411,10 @@ window.DASHBOARD_DATA = {
       "program": "Parasail",
       "provider": "Parasail",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-21",
       "date_received": null,
       "next_action": ""
     },
@@ -16424,10 +16424,10 @@ window.DASHBOARD_DATA = {
       "program": "Parasail",
       "provider": "Parasail",
       "consultant": "Yuliia",
-      "status": "Scheduled",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
-      "date_applied": null,
+      "date_applied": "2026-12-21",
       "date_received": null,
       "next_action": ""
     },
@@ -16944,7 +16944,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-21",
-        3
+        7
       ],
       [
         "2026-12-24",
