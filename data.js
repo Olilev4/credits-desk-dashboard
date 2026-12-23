@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-23 05:20 UTC",
+  "generated_at": "2026-12-23 13:21 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1129,
-    "total_received_usd": 3488650.0,
+    "total_applications": 1138,
+    "total_received_usd": 3490650.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
-      "Received": 219,
-      "Applied": 623,
+      "Received": 220,
+      "Applied": 631,
       "Rejected by NVIDIA": 18,
       "Rejected": 249,
       "Scheduled": 3,
@@ -10636,6 +10636,19 @@ window.DASHBOARD_DATA = {
     {
       "id": "",
       "company": "outwait.tech",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "outwait.tech",
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
@@ -15952,6 +15965,97 @@ window.DASHBOARD_DATA = {
     },
     {
       "id": "",
+      "company": "cimosa.net",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Yearmark.co",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "stillroom.tech",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "turnout.here",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "scantling.xyz",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "lapwing.work",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "trokar.co",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
       "company": "ferrule.fit",
       "program": "Photoroom API Startup plan",
       "provider": "Photoroom",
@@ -16684,7 +16788,7 @@ window.DASHBOARD_DATA = {
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Rejected",
+      "status": "Applied",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-17",
@@ -16775,11 +16879,11 @@ window.DASHBOARD_DATA = {
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 2000.0,
       "date_applied": "2026-12-22",
-      "date_received": null,
+      "date_received": "2026-12-23",
       "next_action": ""
     },
     {
@@ -16870,6 +16974,19 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-22",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pintle.cloud",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Rejected",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
       "date_received": null,
       "next_action": ""
     }
@@ -17185,6 +17302,10 @@ window.DASHBOARD_DATA = {
         22
       ],
       [
+        "2026-12-23",
+        9
+      ],
+      [
         "2026-12-24",
         1
       ]
@@ -17397,6 +17518,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-22",
         201000.0
+      ],
+      [
+        "2026-12-23",
+        2000.0
       ]
     ]
   }
