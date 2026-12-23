@@ -1,12 +1,12 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-23 13:21 UTC",
+  "generated_at": "2026-12-23 22:41 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1138,
-    "total_received_usd": 3490650.0,
+    "total_applications": 1139,
+    "total_received_usd": 3590650.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
-      "Received": 220,
+      "Received": 221,
       "Applied": 631,
       "Rejected by NVIDIA": 18,
       "Rejected": 249,
@@ -5335,11 +5335,11 @@ window.DASHBOARD_DATA = {
       "program": "Microsoft for Startups",
       "provider": "Microsoft Azure",
       "consultant": "Mykhailo",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 100000.0,
       "date_applied": "2026-09-21",
-      "date_received": null,
+      "date_received": "2026-12-23",
       "next_action": "Wait for decision"
     },
     {
@@ -16989,6 +16989,19 @@ window.DASHBOARD_DATA = {
       "date_applied": "2026-12-23",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Letztstand.com",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -17303,7 +17316,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-23",
-        9
+        10
       ],
       [
         "2026-12-24",
@@ -17521,7 +17534,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-23",
-        2000.0
+        102000.0
       ]
     ]
   }
