@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-24 05:26 UTC",
+  "generated_at": "2026-12-24 13:29 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1139,
-    "total_received_usd": 3590650.0,
+    "total_applications": 1149,
+    "total_received_usd": 3615650.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
-      "Received": 221,
-      "Applied": 631,
+      "Received": 222,
+      "Applied": 640,
       "Rejected by NVIDIA": 18,
       "Rejected": 249,
       "Scheduled": 3,
@@ -2895,6 +2895,32 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-11",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "astragal.team",
+      "program": "Corti",
+      "provider": "Corti",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "astragal.team",
+      "program": "Runware",
+      "provider": "Runware",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-23",
       "date_received": null,
       "next_action": ""
     },
@@ -15592,11 +15618,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Yuliia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-12-08",
-      "date_received": null,
+      "date_received": "2026-12-24",
       "next_action": ""
     },
     {
@@ -16051,6 +16077,84 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-23",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "ogonek.dev",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dokaz.fit",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "doublet.global",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "maketa.vip",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "plata.ventures",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "moonhub.ink",
+      "program": "AWS Activate Portfolio",
+      "provider": "AWS",
+      "consultant": "Yuliia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
       "date_received": null,
       "next_action": ""
     },
@@ -17002,6 +17106,32 @@ window.DASHBOARD_DATA = {
       "date_applied": "2026-12-23",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "astragal.team",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "tapeback.codes",
+      "program": "Google for Startups Cloud — AI-first tier",
+      "provider": "Google",
+      "consultant": "Olha",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -17316,11 +17446,11 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-23",
-        10
+        11
       ],
       [
         "2026-12-24",
-        1
+        10
       ]
     ],
     "received": [
@@ -17535,6 +17665,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-23",
         102000.0
+      ],
+      [
+        "2026-12-24",
+        25000.0
       ]
     ]
   }
