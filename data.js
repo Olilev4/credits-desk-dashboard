@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-24 13:29 UTC",
+  "generated_at": "2026-12-24 22:35 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1149,
+    "total_applications": 1153,
     "total_received_usd": 3615650.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
       "Received": 222,
-      "Applied": 640,
+      "Applied": 644,
       "Rejected by NVIDIA": 18,
       "Rejected": 249,
       "Scheduled": 3,
@@ -17132,6 +17132,58 @@ window.DASHBOARD_DATA = {
       "date_applied": "2026-12-24",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "rangeholder.pro",
+      "program": "Corti",
+      "provider": "Corti",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "plimsoll.live",
+      "program": "Corti",
+      "provider": "Corti",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "ferrule.fit",
+      "program": "Corti",
+      "provider": "Corti",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "forbear.works",
+      "program": "Corti",
+      "provider": "Corti",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -17450,7 +17502,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-24",
-        10
+        14
       ]
     ],
     "received": [
