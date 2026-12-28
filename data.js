@@ -1,15 +1,15 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-28 05:24 UTC",
+  "generated_at": "2026-12-28 15:53 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1153,
-    "total_received_usd": 3615650.0,
+    "total_applications": 1157,
+    "total_received_usd": 3642650.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
-      "Received": 222,
-      "Applied": 644,
+      "Received": 224,
+      "Applied": 645,
       "Rejected by NVIDIA": 18,
-      "Rejected": 249,
+      "Rejected": 250,
       "Scheduled": 3,
       "Approved": 7,
       "Blocked": 1,
@@ -1989,7 +1989,7 @@ window.DASHBOARD_DATA = {
       "provider": "CoralBricks",
       "credit_amount": "",
       "tier": "",
-      "notes": "Relevant"
+      "notes": "not active"
     },
     {
       "program": "Parasail for Startups",
@@ -2618,11 +2618,11 @@ window.DASHBOARD_DATA = {
       "program": "AWS Activate Portfolio",
       "provider": "AWS",
       "consultant": "Olha",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 25000.0,
       "date_applied": "2026-10-01",
-      "date_received": null,
+      "date_received": "2026-12-28",
       "next_action": ""
     },
     {
@@ -2917,7 +2917,7 @@ window.DASHBOARD_DATA = {
       "program": "Runware",
       "provider": "Runware",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-23",
@@ -17100,11 +17100,11 @@ window.DASHBOARD_DATA = {
       "program": "Google for Startups Cloud — AI-first tier",
       "provider": "Google",
       "consultant": "Olha",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 2000.0,
       "date_applied": "2026-12-23",
-      "date_received": null,
+      "date_received": "2026-12-24",
       "next_action": ""
     },
     {
@@ -17182,6 +17182,58 @@ window.DASHBOARD_DATA = {
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-24",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "contracena.online",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-28",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "contracena.online",
+      "program": "xAI Grok — Signup Credit",
+      "provider": "Grok",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-28",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "contracena.online",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-28",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Ableitung.co",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-28",
       "date_received": null,
       "next_action": ""
     }
@@ -17503,6 +17555,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-24",
         14
+      ],
+      [
+        "2026-12-28",
+        4
       ]
     ],
     "received": [
@@ -17720,6 +17776,10 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-24",
+        27000.0
+      ],
+      [
+        "2026-12-28",
         25000.0
       ]
     ]
