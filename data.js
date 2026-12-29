@@ -1,15 +1,15 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-29 01:35 UTC",
+  "generated_at": "2026-12-29 14:44 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1157,
-    "total_received_usd": 3642650.0,
+    "total_applications": 1161,
+    "total_received_usd": 3659450.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
-      "Received": 224,
-      "Applied": 645,
+      "Received": 227,
+      "Applied": 638,
       "Rejected by NVIDIA": 18,
-      "Rejected": 250,
+      "Rejected": 258,
       "Scheduled": 3,
       "Approved": 7,
       "Blocked": 1,
@@ -2306,7 +2306,7 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-22",
@@ -2878,7 +2878,7 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-22",
@@ -2891,11 +2891,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-12-11",
-      "date_received": null,
+      "date_received": "2026-12-28",
       "next_action": ""
     },
     {
@@ -2930,7 +2930,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-18",
@@ -4321,7 +4321,7 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-22",
@@ -4620,7 +4620,7 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-22",
@@ -4633,7 +4633,7 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-21",
@@ -4750,7 +4750,7 @@ window.DASHBOARD_DATA = {
       "program": "xAI Grok — Signup Credit",
       "provider": "Grok",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-11-16",
@@ -4763,11 +4763,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-12-17",
-      "date_received": null,
+      "date_received": "2026-12-28",
       "next_action": ""
     },
     {
@@ -6518,7 +6518,7 @@ window.DASHBOARD_DATA = {
       "program": "LiveKit Startups",
       "provider": "LiveKit",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Rejected",
       "requested_usd": null,
       "approved_usd": null,
       "date_applied": "2026-12-21",
@@ -10665,11 +10665,11 @@ window.DASHBOARD_DATA = {
       "program": "ElevenLabs Startup Grant",
       "provider": "ElevenLabs",
       "consultant": "Dariia",
-      "status": "Applied",
+      "status": "Received",
       "requested_usd": null,
-      "approved_usd": null,
+      "approved_usd": 5600.0,
       "date_applied": "2026-12-23",
-      "date_received": null,
+      "date_received": "2026-12-28",
       "next_action": ""
     },
     {
@@ -17236,6 +17236,58 @@ window.DASHBOARD_DATA = {
       "date_applied": "2026-12-28",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Kneewall.co",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "Kneewall.co",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "heedwell.live",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "heedwell.live",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-29",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -17559,6 +17611,10 @@ window.DASHBOARD_DATA = {
       [
         "2026-12-28",
         4
+      ],
+      [
+        "2026-12-29",
+        4
       ]
     ],
     "received": [
@@ -17780,7 +17836,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-28",
-        25000.0
+        41800.0
       ]
     ]
   }
