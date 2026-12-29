@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-29 14:44 UTC",
+  "generated_at": "2026-12-29 23:15 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1161,
+    "total_applications": 1165,
     "total_received_usd": 3659450.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
       "Received": 227,
-      "Applied": 638,
+      "Applied": 642,
       "Rejected by NVIDIA": 18,
       "Rejected": 258,
       "Scheduled": 3,
@@ -17288,6 +17288,58 @@ window.DASHBOARD_DATA = {
       "date_applied": "2026-12-29",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dramatis.club",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "dramatis.club",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "scruple.live",
+      "program": "ElevenLabs Startup Grant",
+      "provider": "ElevenLabs",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-29",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "scruple.live",
+      "program": "LiveKit Startups",
+      "provider": "LiveKit",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2026-12-29",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -17614,7 +17666,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2026-12-29",
-        4
+        8
       ]
     ],
     "received": [
