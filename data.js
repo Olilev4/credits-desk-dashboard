@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-30 13:52 UTC",
+  "generated_at": "2026-12-30 23:49 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
     "total_applications": 1176,
@@ -2073,14 +2073,14 @@ window.DASHBOARD_DATA = {
       "provider": "FastPix",
       "credit_amount": "<4 years old; <$10M raised; ~10,000 min stored / 100K views per month; Priority C, source: Checked (Hermes, 30.11.2026)",
       "tier": "",
-      "notes": ""
+      "notes": "No"
     },
     {
       "program": "Arcade for Startups",
       "provider": "Arcade",
       "credit_amount": "Pre-seed–Series A; <$15M raised; ≤25 people; VC/accelerator (bootstrapped case by case); Card required; renews at $139/month after 6 months; Priority C, source: Checked (Hermes, 30.11.2026)",
       "tier": "",
-      "notes": ""
+      "notes": "No"
     },
     {
       "program": "Unistam Startup Program",
@@ -2143,7 +2143,7 @@ window.DASHBOARD_DATA = {
       "provider": "Layercode",
       "credit_amount": "Raised < $5M; voice AI products; Engineering support, reply within 24h; Priority C, source: Checked (Hermes, 30.11.2026)",
       "tier": "",
-      "notes": ""
+      "notes": "No"
     },
     {
       "program": "Tencent RTC Startups Program",
