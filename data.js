@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2027-01-01 14:44 UTC",
+  "generated_at": "2027-01-01 23:23 UTC",
   "source": "Credits desk tracker (Google Sheet)",
   "overall": {
-    "total_applications": 1205,
+    "total_applications": 1207,
     "total_received_usd": 3659450.0,
     "open_pipeline_usd": 82000.0,
     "status_counts": {
       "Received": 227,
-      "Applied": 670,
+      "Applied": 672,
       "Rejected by NVIDIA": 18,
       "Rejected": 270,
       "Scheduled": 3,
@@ -17860,6 +17860,32 @@ window.DASHBOARD_DATA = {
       "date_applied": "2027-01-01",
       "date_received": null,
       "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "scruple.live",
+      "program": "Fish Audio Startup Program",
+      "provider": "Fish Audio",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2027-01-01",
+      "date_received": null,
+      "next_action": ""
+    },
+    {
+      "id": "",
+      "company": "pontra.org",
+      "program": "Fish Audio Startup Program",
+      "provider": "Fish Audio",
+      "consultant": "Dariia",
+      "status": "Applied",
+      "requested_usd": null,
+      "approved_usd": null,
+      "date_applied": "2027-01-01",
+      "date_received": null,
+      "next_action": ""
     }
   ],
   "timeseries": {
@@ -18198,7 +18224,7 @@ window.DASHBOARD_DATA = {
       ],
       [
         "2027-01-01",
-        16
+        18
       ]
     ],
     "received": [
